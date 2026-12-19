@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey | Shubhendra Gautam</title>
+<meta name="description" content="From robotics at IIT Ropar to trading systems: the story and a dated timeline of Shubhendra Gautam&#x27;s work, with sources.">
+<link rel="canonical" href="https://shubhendragautam.com/journey/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="Journey | Shubhendra Gautam">
+<meta property="og:description" content="From robotics at IIT Ropar to trading systems: the story and a dated timeline of Shubhendra Gautam&#x27;s work, with sources.">
+<meta property="og:url" content="https://shubhendragautam.com/journey/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "From a talking mirror to trading systems",
+   "author": {
+    "@id": "https://shubhendragautam.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shubhendragautam.com/#person"
+   },
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "mainEntityOfPage": "https://shubhendragautam.com/journey/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Journey",
+     "item": "https://shubhendragautam.com/journey/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/" aria-current="page">Journey</a><a href="/trado/">TRADO</a><a href="/writing/">Writing</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</header>
+<main id="main">
+
+<article class="prose">
+  <h1>From a talking mirror to trading systems</h1>
+  <p class="lede">How I went from building robots and drones at IIT Ropar to building trading systems at TRADO. The story comes first; a dated timeline follows.</p>
+  <nav class="toc" aria-label="On this page"><a href="#timeline">Jump to the timeline</a></nav>
+  <h2 id="varanasi-to-ropar">Varanasi to Ropar</h2>
+<p>I grew up in Varanasi and went to DALIMSS Sunbeam School. In 2017 I joined IIT Ropar to study electrical engineering. I walked into the Robotics Club in my first month and, in a sense, never left.</p>
+<p>My first real build came that winter. For the institute's robo-war event we designed a wireless fighter robot: 750 mm wide, a metre tall, 50 kilograms, armed, and built in the mechanical workshop from AutoCAD drawings. It taught me motors, controllers and the difference between a design that works on paper and one that survives a collision. In the same months I helped build a website for the institute's technology museum lab and volunteered at BAJA SAEINDIA, running the manoeuvrability test.</p>
+<h2 id="a-summer-inside-an-exoskeleton">A summer inside an exoskeleton</h2>
+<p>In the summer of 2018 I joined PunjRobotics at IIT Ropar as a research intern, on a wearable exoskeleton for the upper limb. My job was to capture the motion of a human arm in real time. I combined inertial sensors with a Kinect depth camera to get live 3D coordinates of the limb, then used a National Instruments CompactRIO controller to simulate and drive the motion.</p>
+<p>It was my first experience of a system where a few milliseconds of lag is the difference between a machine that helps and one that hurts. That idea followed me for years.</p>
+<h2 id="things-that-fly">Things that fly</h2>
+<p>That autumn I became Co-Representative of the Aeromodelling Club, and for a year most of what I built had wings or rotors.</p>
+<ul><li><strong>A medical-kit drone</strong> for the Inter IIT Tech Meet in December 2018. It flew a planned route in bad weather with a 50-gram payload, watched its own battery and turned back if it could not complete the trip.</li><li><strong>A radio-controlled plane with a cambered airfoil wing</strong>, made fully autonomous with an ArduPilot flight controller and GPS. The goal was to carry blood to remote areas with no pilot.</li><li><strong>Deployable wings.</strong> We studied and simulated mechanisms that let a wing unfold in flight without turbulence. The design was selected for a DRDO exhibition.</li><li><strong>Navigation maths.</strong> I modelled how an extended Kalman filter can correct a drone's latitude, longitude and height using a gyrocompass and a depth sensor.</li><li><strong>A drone swarm</strong> for the DRDO SASE UAV Fleet Challenge in late 2019. The fleet flew autonomously, planned its own visual coverage and picked targets out of clutter with computer vision. We used YOLOv3 and ResNet for detection and MAVLink for communication between drones.</li></ul>
+<h2 id="robots-for-real-problems">Robots for real problems</h2>
+<p>Back on the ground, the Robotics Club gave me harder problems each year.</p>
+<ul><li><strong>A toilet-cleaning robot</strong> for an Inter IIT Tech Meet. In a team of six, two of us built the computer vision. With a Kinect and a Raspberry Pi the robot found stains, a bucket and paper on the floor of a room it had never seen, and navigated to them.</li><li><strong>A traffic signal that watches the road.</strong> A camera and a Raspberry Pi measured traffic density with OpenCV and set the signal timing to match.</li><li><strong>A terrace-farming robot</strong> for hilly regions, built for the Inter IIT Tech Meet in December 2019. It ploughed, seeded, levelled and harvested, and had a lifting mechanism to climb from one terrace to the next. It found its position by reading the texture of the soil with visual odometry.</li><li><strong>Easy Krishi</strong>, an Android app that began as a course project on what farmers actually need. It let a farmer book a tractor, labour or equipment at government-fixed prices and check live market rates for seeds.</li><li><strong>Low-cost home automation and water monitoring</strong>, using Bolt IoT, LoRa boards and voice control.</li><li><strong>A low-cost ventilator</strong>, designed and tested in the first months of COVID-19 in 2020 with a PLC and stepper motors.</li></ul>
+<p>Not all of these became products. Each one taught me to take a vague problem, break it into sensors, software and control, and get to a working prototype quickly.</p>
+<h2 id="the-talking-mirror-and-my-first-company">The talking mirror and my first company</h2>
+<p>The project that changed my direction started in August 2018. I wanted a mirror you could talk to.</p>
+<p>The Smart Talking Mirror showed your reflection with useful information layered on top. You controlled it by voice, touch or gesture. It worked as a personal assistant, ran the home's appliances, and used augmented reality so you could try a hairstyle or an outfit without changing. We were also working on tracking fitness and appearance over time. The first version ran on a Raspberry Pi; later ones used an ASUS Tinker Board, a Kinect sensor and Google's AIY voice kit.</p>
+<p>In January 2019 the idea was incubated at the Technology Business Incubator Foundation at IIT Ropar, and it reached the grand finale of the Startup India Punjab Yatra, selected out of 210 companies. That February our teams placed second in the Makeathon and third in Project Sushen at Advitiya, the institute's tech festival. In July 2019 we registered the company as Zynix Technoking Pvt Ltd, to put smart mirrors into homes, salons, hotels, cars and shops. That December, at the Progressive Punjab Investors Meet, <a href="https://www.huffingtonpost.in/entry/punjab-s-young-tech-founders-take-on-everything-from-fastag-to-army-weapons_in_5df0d521e4b06a50a2e79823">HuffPost India featured the mirror</a> in a story on Punjab's young technology founders.</p>
+<p>I was a second-year student running a company and its technology. I learned what no course covers: registering a company, pitching to people who have heard a hundred pitches, and finding out that a good demo is not yet a business.</p>
+<h2 id="sweepy-tracking-a-clean-floor-tile-by-tile">Sweepy: tracking a clean floor, tile by tile</h2>
+<p>Alongside Zynix I started a second venture with a senior from IIT Ropar, Avinash Gupta. Sweepy was a housekeeping management service built on indoor positioning. We used Bluetooth beacons to track a cleaner's position to within about one square foot, so a building manager could see which tiles had been cleaned without a supervisor walking the floor.</p>
+<p>We built the prototype and tested it. It worked, but the hardware cost too much to deploy at scale and we could not raise funding for it. We dropped it when COVID-19 arrived.</p>
+<h2 id="shuzzly-trying-on-shoes-without-a-shop">Shuzzly: trying on shoes without a shop</h2>
+<p>After graduating in 2021 I took the mirror's best idea, virtual try-on, and narrowed it to one product. Shuzzly let you try on shoes virtually and recommended your size automatically. I trained the machine-learning models behind the fit and sizing myself, and finished a working prototype as an Android app.</p>
+<p>I hoped to work with brands like Nike and Adidas. Those collaborations did not happen, and I dropped the idea. By then I had built three products that worked and none that had become a business. The lesson was the same each time: technology that works is the start of a company, not the whole of it.</p>
+<h2 id="leading-not-only-building">Leading, not only building</h2>
+<p>Alongside the projects I took on roles that had little to do with soldering. After the Aeromodelling Club I became Representative of the Robotics Club, and held the role from 2019 to 2021. I led IIT Ropar's contingent at the Inter IIT Tech Meet at IIT Roorkee in December 2019. For Advitiya 2020 I was on the core team as Event Head, ran the Startup Conclave, and built the festival's registration and payments website in Django.</p>
+<p>I coordinated Pehchaan, a student initiative where we taught robotics to children from government schools. I reached the top 20 in the first round of Flipkart GRiD 2.0 in 2020, and in January 2021 I was a delegate at the HPAIR Harvard Conference.</p>
+<p>These roles taught me to get a group of talented, stubborn people to ship one thing together. That turned out to be most of what a founder does.</p>
+<h2 id="why-trading">Why trading</h2>
+<p>In 2022, as the Russia-Ukraine war shook markets, I invested some of my own capital and became curious about how finance actually works. I started with the basics of the stock market, then moved to derivatives, the Indian market and global markets.</p>
+<p>I did not learn alone. Over the next years I got to know and talk with more than a thousand experienced traders, and they kept describing the same gap between technology and trading. Advanced tools for Indian retail traders were missing, too expensive, or too complicated for ordinary people. Traders knew their strategies but had no simple way to automate them. Even a basic scalping terminal for derivatives did not exist.</p>
+<p>So I started building. I wrote trading indicators and algos and gave them to the community. As traders used them, I gained the confidence to do something bigger for them. I built my own algo product, tested it on MetaTrader 5, and planned to launch it through a third-party platform in December 2022. On launch day it failed.</p>
+<p>The strategy was not the problem. The slippage on the third-party platforms that executed the orders was. That day I decided to build my own algo platform: one where a trader can describe a strategy in a plain prompt, backtest it and automate it. I kept writing algos for the community while I researched how to build it.</p>
+<p>It was a familiar kind of problem. A drone that must decide in milliseconds whether to continue or turn back is not so different from software that must place an order the instant a signal fires. Both are real-time systems where delay costs something. I knew how to build those.</p>
+<h2 id="building-trado">Building TRADO</h2>
+<p>In November 2023 Ashish Bedi and I launched the first version of TRADO: a scalping terminal for derivatives traders, connected to one broker, Finvasia. The response surprised us. In under two months it went from zero to more than 500 users.</p>
+<p>In February 2024 we moved to IIT Gandhinagar for a six-month pre-incubation. Two more friends from IIT Ropar, Adarsh Kumar and Vivek Yadav, joined us there, and a senior from our college backed us with an angel round. We kept adding brokers until the terminal worked with eight, and added no-code algos and risk tools.</p>
+<p>In the autumn of 2024 we incorporated the company as Windigotrade Pvt Ltd, and in October we met 100X.VC. They invested in our pre-seed round that December, and TRADO was announced in their twelfth cohort in January 2025. We are also recognised under Startup India.</p>
+<p>By late 2024 more than 1,500 traders had placed over 800,000 orders on the terminal. It has since passed 10,000 sign-ups and 2 million orders. Copy trading, algo trading, custom indicators and a trading journal followed through 2025.</p>
+<h2 id="the-move-to-crypto">The move to crypto</h2>
+<p>Today our main product is <a href="https://connect.trado.trade">Connect by TRADO</a>. It takes a TradingView alert, a marketplace strategy or a trade copied from another trader and places the order in the trader's own CoinDCX account, where we are an official partner. More than 2,600 traders are active on it, with over Rs 191 crore of CoinDCX futures volume a month. We are building Strategy Lab so traders can design and test a strategy on historical data before risking money on it.</p>
+<p>One thing has stayed constant. TRADO is a technology company. We are not a broker, an exchange or a custodian, and we never hold a trader's funds.</p>
+<h2 id="what-i-believe-now">What I believe now</h2>
+<p>Retail traders in India are told two stories: that trading is gambling, and that someone has a secret strategy to sell them. I think both are wrong. Trading is a discipline of rules, sizing and risk, and software can make that discipline easier to follow.</p>
+<p>I still build the way I did at Ropar: start with a problem someone actually has, get a prototype in front of them fast, and let the result decide.</p>
+  <h2 id="timeline">Timeline</h2>
+  <ol class="timeline"><li><time>2014, 2016</time><p>Class X and XII at DALIMSS Sunbeam School, Varanasi</p></li><li><time>Jul 2017</time><p>Joined IIT Ropar, B.Tech in Electrical Engineering; joined the Robotics Club</p></li><li><time>Nov 2017 - Feb 2018</time><p>Designed a 50 kg wireless fighter robot (750 x 750 x 1000 mm)</p></li><li><time>Jan - Apr 2018</time><p>Built the Technology Museum Lab website in a team of three</p></li><li><time>Mar 2018</time><p>Volunteer at BAJA SAEINDIA, managing the manoeuvrability test</p></li><li><time>Jun - Nov 2018</time><p>Research intern, PunjRobotics: real-time motion capture and control for a wearable upper-limb exoskeleton</p></li><li><time>Aug 2018</time><p>Started the Smart Talking Mirror: voice, touch and gesture control, augmented-reality try-on, home automation</p></li><li><time>Aug 2018 - May 2019</time><p>Co-Representative, Aeromodelling Club, IIT Ropar</p></li><li><time>Oct - Dec 2018</time><p>Autonomous drone to carry medical kits in storms, for the Inter IIT Tech Meet</p></li><li><time>Nov 2018 - Jan 2019</time><p>Deployable-wing design, selected for a DRDO exhibition; autonomous RC plane to carry blood to remote areas</p></li><li><time>Jan 2019</time><p>Mirror startup incubated at the Technology Business Incubator Foundation (TBIF), IIT Ropar; grand finale of the Startup India Punjab Yatra, selected out of 210 companies</p></li><li><time>Feb 2019</time><p>2nd place, Makeathon, and 3rd place, Project Sushen, at Advitiya 2019</p></li><li><time>Apr 2019 - May 2020</time><p>Easy Krishi: an app for farmers to hire tractors, labour and equipment at government-fixed prices</p></li><li><time>May 2019 - May 2021</time><p>Representative, Robotics Club; student coordinator at Pehchaan, teaching robotics to government school students</p></li><li><time>Jul 2019</time><p>Zynix Technoking Pvt Ltd registered, an AI and mixed-reality (AR/VR) startup</p></li><li><time>Aug 2019 - Feb 2020</time><p>Core team, Event Head and Startup Conclave Head, Advitiya 2020; built the festival's registration and payments website</p></li><li><time>Oct - Dec 2019</time><p>Autonomous terrace-farming robot for hilly areas; DRDO SASE UAV Fleet Challenge (drone swarm with computer vision); IoT water monitoring and home automation</p></li><li><time>Dec 2019</time><p>Contingent Leader, Inter IIT Tech Meet, IIT Roorkee</p></li><li><time>Dec 2019</time><p>Featured by HuffPost India at the Progressive Punjab Investors Meet <a class="src" href="https://www.huffingtonpost.in/entry/punjab-s-young-tech-founders-take-on-everything-from-fastag-to-army-weapons_in_5df0d521e4b06a50a2e79823">HuffPost India</a></p></li><li><time>Mar - Jul 2020</time><p>Designed and tested a low-cost ventilator during the first COVID-19 wave</p></li><li><time>Jul 2020</time><p>Top 20 in round 1, Flipkart GRiD 2.0 engineering campus challenge</p></li><li><time>Jan 2021</time><p>Delegate, HPAIR Harvard Conference 2021</p></li><li><time>2021</time><p>Graduated from IIT Ropar</p></li><li><time>2021 - 2022</time><p>Built Shuzzly, a virtual shoe try-on with automatic size recommendation</p></li><li><time>2022</time><p>Began studying markets and derivatives; built indicators and algos for the trading community</p></li><li><time>Nov 2023</time><p>Launched the TRADO scalping terminal with Ashish Bedi on one broker; 0 to 500+ users in under two months <a class="src" href="https://www.trado.trade/our-story">trado.trade</a></p></li><li><time>Feb 2024</time><p>Pre-incubation at IIT Gandhinagar; Adarsh Kumar and Vivek Yadav joined as co-founders</p></li><li><time>2024</time><p>Startup India recognition; terminal connected to eight Indian brokers; exhibited at Global Fintech Fest, Mumbai <a class="src" href="https://www.trado.trade/our-story">trado.trade</a></p></li><li><time>Sep 2024</time><p>Windigotrade Pvt Ltd incorporated</p></li><li><time>Jan 2025</time><p>TRADO announced in 100X.VC's twelfth cohort <a class="src" href="https://inc42.com/company/trado-backed-by-100x-vc-/">Inc42</a></p></li><li><time>2025</time><p>Launched copy trading, algo trading and the trading journal</p></li><li><time>2026</time><p>Connect by TRADO live as an official partner of CoinDCX <a class="src" href="https://connect.trado.trade/about">Connect by TRADO</a></p></li><li><time>Mar 2026</time><p>TRADO was Analytics Track partner at Niti Yukt 2026, NALSAR</p></li></ol>
+</article>
+
+</main>
+<footer class="site">
+  <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a></nav>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam. Page last updated 2026-12-20.</p>
+</footer>
+</body>
+</html>
