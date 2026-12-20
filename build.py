@@ -41,7 +41,12 @@ NAV = [
 # PHOTOS: put the image file in assets/gallery/, then add a line to an album below
 # (or add a new album for a new event). Newest album first.
 #   album = (title, date, one-line description, [(filename, description of the photo), ...])
+#   add "wide" as a fifth item for an album of landscape (group) photos
 GALLERY = [
+    ("With the 100X.VC team", "July 2026",
+     "Catching up with the team at 100X.VC, our first investor, to share where TRADO stands.",
+     [("trado-founders-with-100x-vc-team-2026.jpg", "Shubhendra Gautam and the TRADO founders with the 100X.VC team in July 2026")],
+     "wide"),
     ("Founder portraits", "TRADO office, 2026",
      "Official portraits. Free to use with stories about Shubhendra or TRADO.",
      [("shubhendra-gautam-founder-ceo-trado-closeup.jpg", "Shubhendra Gautam, Founder and CEO of TRADO, close-up portrait"),
@@ -454,7 +459,7 @@ def page(path, title, description, body, schema=None, noindex=False, crumb=None)
 <meta name="twitter:site" content="@Shubhendra_07">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="/style.css?v={TODAY}g">
+<link rel="stylesheet" href="/style.css?v={TODAY}h">
 {ld}
 </head>
 <body>
@@ -805,19 +810,21 @@ def build():
 
     # Gallery (kept out of the nav, the sitemap and search until more photographs are approved)
     albums, images = "", []
-    for title, when, about, shots in GALLERY:
+    for album in GALLERY:
+        title, when, about, shots = album[:4]
+        wide = len(album) > 4
+        dims = 'width="1600" height="900"' if wide else 'width="933" height="1400"'
         cells = ""
         for fname, alt in shots:
             src = f"/assets/gallery/{fname}"
-            cells += (f'<a href="{src}"><img src="{src}" alt="{html.escape(alt)}" loading="lazy" '
-                      f'width="933" height="1400"></a>')
+            cells += f'<a href="{src}"><img src="{src}" alt="{html.escape(alt)}" loading="lazy" {dims}></a>'
             images.append({"@type": "ImageObject", "contentUrl": DOMAIN + src, "caption": alt,
                            "creditText": "Shubhendra Gautam"})
         albums += f"""
 <section class="block album">
   <div class="head"><div><p class="eyebrow">{html.escape(when)}</p><h2>{html.escape(title)}</h2></div>
   <p>{html.escape(about)}</p></div>
-  <div class="shots">{cells}</div>
+  <div class="shots{' wide' if wide else ''}">{cells}</div>
 </section>"""
     body = head("Photos", 'Moments from the <span class="grad">journey</span>',
                 "Portraits, talks, campus visits and events. Click any photo to open it full size.") + albums + CTA
