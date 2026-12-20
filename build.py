@@ -24,6 +24,8 @@ PROFILES = [
     ("YouTube", "https://www.youtube.com/@shubhendragautam"),
     ("TRADO", "https://www.trado.trade"),
     ("Connect by TRADO", "https://connect.trado.trade"),
+    ("Strategy Lab", "https://algo.trado.trade"),
+    ("TRADO x WazirX", "https://wazirx.trado.trade"),
 ]
 
 NAV = [
