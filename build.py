@@ -955,6 +955,9 @@ def build():
     # Google Search Console ownership file: must stay at the site root
     (OUT / "google0e3b3667e2b0b3d6.html").write_text("google-site-verification: google0e3b3667e2b0b3d6.html")
     shutil.copytree(Path(__file__).parent / "assets", OUT / "assets", dirs_exist_ok=True)
+    # IndexNow (Bing, Yandex and others): the key file must sit at the site root, named after the key
+    indexnow = (Path(__file__).parent / "assets" / "indexnow-key.txt").read_text().strip()
+    (OUT / f"{indexnow}.txt").write_text(indexnow)
     # browsers and Google look for these two at the site root
     for icon in ("favicon.ico", "apple-touch-icon.png"):
         shutil.copy(Path(__file__).parent / "assets" / icon, OUT / icon)
