@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060c">
+<title>Backtest before you automate | Shubhendra Gautam</title>
+<meta name="description" content="What a backtest can and cannot tell you, and how to test a trading strategy without fooling yourself before you automate it. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<link rel="canonical" href="https://shubhendragautam.com/writing/backtest-before-you-automate/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="Backtest before you automate | Shubhendra Gautam">
+<meta property="og:description" content="What a backtest can and cannot tell you, and how to test a trading strategy without fooling yourself before you automate it. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<meta property="og:url" content="https://shubhendragautam.com/writing/backtest-before-you-automate/">
+<meta property="og:image" content="https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css?v=2026-12-20j">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://shubhendragautam.com/writing/backtest-before-you-automate/#article",
+   "headline": "Backtest before you automate: what a backtest can and cannot tell you",
+   "description": "What a backtest can and cannot tell you, and how to test a trading strategy without fooling yourself before you automate it. By Shubhendra Gautam, Founder & CEO of TRADO.",
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://shubhendragautam.com/writing/backtest-before-you-automate/",
+   "url": "https://shubhendragautam.com/writing/backtest-before-you-automate/",
+   "image": "https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam",
+    "url": "https://shubhendragautam.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://shubhendragautam.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Backtest before you automate",
+     "item": "https://shubhendragautam.com/writing/backtest-before-you-automate/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/">Journey</a><a href="/trado/">TRADO</a><a href="/writing/" aria-current="page">Writing</a><a href="/gallery/">Photos</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 20 December 2026</p>
+  <h1>Backtest before you automate</h1>
+  <p class="lede">What a backtest can and cannot tell you, and how to test a strategy without fooling yourself.</p>
+</header>
+<article class="prose">
+  <p>Most traders who come to automation already have a strategy in their head. It usually sounds like this: &ldquo;when the price breaks the morning range with volume, I go long and trail a stop.&rdquo; They have traded it by hand, they remember the wins, and they want a machine to do it faster.</p>
+  <p>The first thing I ask is whether they have tested it. Usually the answer is no.</p>
+  <h2>What a backtest is</h2>
+  <p>A backtest runs your rules over historical market data and shows what would have happened: every entry, every exit, the profit or loss on each trade. It replaces memory with a record. Memory keeps the good trades. A backtest keeps all of them.</p>
+  <h2>What it can tell you</h2>
+  <p>A backtest answers three questions well.</p>
+  <ul>
+    <li>Did the rule make money at all over a long period, after costs?</li>
+    <li>How bad did it get? The deepest loss from a peak tells you what you would have had to sit through.</li>
+    <li>Does the result depend on a handful of trades? If three trades make the whole profit, you do not have a strategy, you have three lucky days.</li>
+  </ul>
+  <h2>What it cannot tell you</h2>
+  <p>A backtest cannot tell you the future, and it is easy to make one lie.</p>
+  <p>The most common way is tuning. You change a setting, the result improves, you change another, it improves again. After twenty rounds you have a strategy that fits the past perfectly and has learned nothing about the market. This is called overfitting, and every trader does it at least once.</p>
+  <p>The second way is ignoring costs. Fees, slippage and, in futures, funding payments are small on one trade and decisive over a thousand. A strategy that trades often can show a healthy profit before costs and a steady loss after them.</p>
+  <h2>How to test without fooling yourself</h2>
+  <p>The discipline that fixes most of this is simple to describe.</p>
+  <ol>
+    <li>Split your data into three parts before you start. Build the strategy on the first part only.</li>
+    <li>Check it on the second part, which it has never seen. If it falls apart there, it was fitted to the past.</li>
+    <li>Keep the third part locked away and use it once, at the very end, as a final test. If you peek and adjust, it stops being a test.</li>
+    <li>Always judge results after costs.</li>
+    <li>Count the trades. A result built on thirty trades is an anecdote.</li>
+  </ol>
+  <h2>Then, and only then, automate</h2>
+  <p>Automation makes a strategy faster and more consistent. It does not make it better. A rule that loses money by hand will lose it more efficiently when a machine runs it.</p>
+  <p>So the order matters: write the rule down, test it honestly, run it on paper or with a small size, and only then let it trade for you. And decide in advance what would make you switch it off, because the day you need that rule is the day you will least want to follow it.</p>
+  <p>None of this guarantees a profit. Trading derivatives carries a real risk of loss, and a good backtest only tells you that a strategy was worth a careful try.</p>
+  <blockquote><p><a href="/about/">Shubhendra Gautam</a> is the Founder &amp; CEO of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
+
+</main>
+<footer class="site"><div class="inner">
+  <div class="row">
+    <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a><a href="https://algo.trado.trade" rel="me noopener">Strategy Lab</a><a href="https://wazirx.trado.trade" rel="me noopener">TRADO x WazirX</a></nav>
+    <a class="built" href="https://www.trado.trade" rel="noopener">Founder of <img src="/assets/trado-logo-white.svg" alt="TRADO" width="93" height="22"></a>
+  </div>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam &middot; Last updated 2026-12-20</p>
+</div></footer>
+</body>
+</html>
