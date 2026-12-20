@@ -70,19 +70,26 @@ GALLERY = [
      "wide"),
     ("Director's Meet at IIT Ropar", "Corporate Connect 3.0, April 2025",
      "Around the board-room table with the institute's leadership and the other industry delegates. Photo: IIT Ropar.",
-     [("iit-ropar-corporate-connect-2025-directors-meet.jpg", "Industry delegates at the Director's Meet in the IIT Ropar board room during Corporate Connect 3.0")],
+     [("shubhendra-gautam-memento-directors-meet-iit-ropar.jpg", "Shubhendra Gautam receiving a memento at the Director's Meet, IIT Ropar, during Corporate Connect 3.0"),
+      ("iit-ropar-corporate-connect-2025-directors-meet.jpg", "Industry delegates at the Director's Meet in the IIT Ropar board room during Corporate Connect 3.0"),
+      ("shubhendra-gautam-directors-meet-iit-ropar.jpg", "Shubhendra Gautam at the board-room table during the Director's Meet at IIT Ropar")],
      "wide"),
     ("100X.VC Class 12 Pitch Day at BSE", "Mumbai, January 2025",
      "Pitching TRADO to investors at the BSE International Convention Hall with the rest of the 100X.VC Class 12 cohort.",
      [("trado-pitch-100x-vc-class-12-pitch-day-bse.jpg", "TRADO's pitch from the podium at the 100X.VC Class 12 VC Pitch Day, BSE, Mumbai", "tall"),
-      ("bse-international-convention-hall-100x-vc-pitch-day.jpg", "The BSE International Convention Hall set up for the 100X.VC Class 12 Pitch Day"),
+      ("shubhendra-gautam-with-founders-100x-vc-pitch-day.jpg", "Shubhendra Gautam with fellow founders around the 100X.VC Class 12 Pitch Day", "tall"),
+      ("shubhendra-gautam-dalal-street-mumbai.jpg", "Shubhendra Gautam on Dalal Street, Mumbai, outside BSE", "tall"),
+      ("shubhendra-gautam-on-stage-bse-pitch-day.jpg", "Shubhendra Gautam on the BSE stage at the 100X.VC Class 12 Pitch Day"),
       ("trado-founders-100x-vc-class-12-pitch-day.jpg", "The TRADO founders at the 100X.VC Class 12 Pitch Day"),
       ("trado-founders-at-bse-mumbai.jpg", "The TRADO founders in front of the BSE emblem in Mumbai"),
-      ("100x-vc-class-12-founders-pitch-day-bse.jpg", "Founders of the 100X.VC Class 12 cohort at the Pitch Day")],
+      ("trado-founders-pointing-at-trado-logo-pitch-day.jpg", "The TRADO founders pointing at the TRADO logo on the 100X.VC Pitch Day backdrop"),
+      ("100x-vc-class-12-founders-pitch-day-bse.jpg", "Founders of the 100X.VC Class 12 cohort at the Pitch Day"),
+      ("bse-international-convention-hall-100x-vc-pitch-day.jpg", "The BSE International Convention Hall set up for the 100X.VC Class 12 Pitch Day")],
      "wide"),
     ("Global Fintech Fest 2024", "Mumbai, August 2024",
      "Three days at India's largest fintech gathering, the year TRADO went there to meet the industry.",
      [("global-fintech-fest-2024-main-stage.jpg", "The main stage at Global Fintech Fest 2024 in Mumbai"),
+      ("shubhendra-gautam-global-fintech-fest-2024.jpg", "Shubhendra Gautam with fellow attendees on the exhibition floor at Global Fintech Fest 2024"),
       ("global-fintech-fest-2024-panel-session.jpg", "A panel session at Global Fintech Fest 2024"),
       ("global-fintech-fest-2024-hall.jpg", "The conference hall at Global Fintech Fest 2024")],
      "wide"),
@@ -492,7 +499,7 @@ def page(path, title, description, body, schema=None, noindex=False, crumb=None)
 <meta name="twitter:site" content="@Shubhendra_07">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="/style.css?v={TODAY}i">
+<link rel="stylesheet" href="/style.css?v={TODAY}j">
 {ld}
 </head>
 <body>
