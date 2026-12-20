@@ -211,10 +211,10 @@ BIO_ONE = (
 )
 
 BIO_50 = (
-    "Shubhendra Gautam is the Founder & CEO of TRADO, a technology platform that automates "
-    "trading for crypto and derivatives traders in India. An electrical engineering graduate "
+    "Shubhendra Gautam is the Founder & CEO of TRADO, an algo trading and AI automation platform "
+    "for crypto derivatives traders in India, with crypto futures automation for CoinDCX and WazirX. An electrical engineering graduate "
     "of IIT Ropar, he started in robotics before moving to real-time trading systems. TRADO "
-    "is backed by 100X.VC and is an official partner of CoinDCX."
+    "is backed by 100X.VC and is an official automation and API trading partner of CoinDCX and WazirX."
 )
 
 BIO_150 = """
@@ -222,9 +222,9 @@ Shubhendra Gautam is an Indian technology entrepreneur and the Founder & CEO of 
 
 He studied electrical engineering at IIT Ropar (B.Tech, 2017-2021), where he represented the Robotics Club and led the institute's contingent at the Inter IIT Tech Meet. As a student he co-founded Zynix Technoking, an AI and mixed-reality startup whose voice-controlled smart mirror was featured by HuffPost India in 2019.
 
-He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as a platform for automated crypto trading. Its product Connect by TRADO turns TradingView alerts, marketplace strategies and copied trades into orders on a trader's own exchange account.
+He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as an algo trading and AI automation platform for the crypto derivatives market, where traders backtest and execute strategies and trade from a scalping terminal built for algo and API trading. Its product Connect by TRADO provides crypto futures automation for CoinDCX and WazirX: TradingView alerts, marketplace strategies and copy trading run automatically in a trader's own exchange account.
 
-TRADO is backed by 100X.VC (Cohort 12, January 2025), recognised by Startup India, and is an official partner of CoinDCX. TRADO is a technology platform, not a broker, exchange or custodian.
+TRADO is backed by 100X.VC (Cohort 12, January 2025), recognised by Startup India, and is an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges, and supplies algo and quant strategies to these official algo partners. TRADO is a technology platform, not a broker, exchange or custodian.
 """
 
 BIO_400 = """
@@ -238,7 +238,7 @@ Shubhendra Gautam works on the systems that turn a trading idea into a live orde
 
 **TRADO.** Shubhendra launched TRADO in November 2023 with Ashish Bedi (COO), as a scalping terminal on a single broker. In February 2024 the company moved to IIT Gandhinagar, where two more IIT Ropar batchmates, Adarsh Kumar (CTO) and Vivek Yadav (CFO), joined as co-founders. They built the first product, TRADO Terminal, because existing terminals were too slow for options scalping. The terminal went on to connect with eight Indian brokers.
 
-TRADO then moved into crypto. Connect by TRADO automates TradingView alerts, marketplace strategies and copy trading on CoinDCX, where TRADO is an official partner. The company also offers futures automation for WazirX users and is building Strategy Lab, a tool to design and backtest systematic strategies.
+TRADO then moved into crypto. Connect by TRADO automates TradingView alerts, marketplace strategies and copy trading on CoinDCX and WazirX. TRADO is an official automation and API trading partner of both FIU-registered exchanges, supplies algo and quant strategies to these official algo partners, and is building Strategy Lab, a tool to design and backtest systematic strategies.
 
 TRADO joined 100X.VC's twelfth cohort in January 2025 and is recognised under the Government of India's Startup India programme. The company is a technology provider. Orders are placed in the trader's own exchange or broker account, and TRADO is not a broker, an exchange or a custodian.
 
@@ -414,7 +414,7 @@ By late 2024 more than 1,500 traders had placed over 800,000 orders on the termi
 
 ## The move to crypto
 
-Today our main product is [Connect by TRADO](https://connect.trado.trade). It takes a TradingView alert, a marketplace strategy or a trade copied from another trader and places the order in the trader's own CoinDCX account, where we are an official partner. More than 2,600 traders are active on it, with over Rs 191 crore of CoinDCX futures volume a month. We are building Strategy Lab so traders can design and test a strategy on historical data before risking money on it.
+Today our main product is [Connect by TRADO](https://connect.trado.trade). It takes a TradingView alert, a marketplace strategy or a trade copied from another trader and places the order in the trader's own CoinDCX account. We are an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges. More than 2,600 traders are active on it, with over Rs 191 crore of CoinDCX futures volume a month. We are building Strategy Lab so traders can design and test a strategy on historical data before risking money on it.
 
 One thing has stayed constant. TRADO is a technology company. We are not a broker, an exchange or a custodian, and we never hold a trader's funds.
 
@@ -555,14 +555,14 @@ LOG = [
     ("2022", "FAIL", "t-fail", "First trading product breaks on launch day. Lesson logged."),
     ("2023", "SHIP", "t-ship", "TRADO terminal goes live. Zero to 500 users in two months."),
     ("2025", "FUND", "t-fund", "100X.VC backs TRADO in its twelfth cohort."),
-    ("2026", "LIVE", "t-live", "Connect by TRADO, an official CoinDCX partner."),
+    ("2026", "LIVE", "t-live", "Connect by TRADO, an official partner of CoinDCX and WazirX."),
 ]
 
 PRODUCT_COPY = {
-    "Connect by TRADO": ("Crypto automation", "Your TradingView alert fires. Connect places the order in your own CoinDCX account. Ready-made strategies and copy trading run the same way."),
+    "Connect by TRADO": ("Crypto futures automation", "Your TradingView alert fires. Connect places the order in your own CoinDCX account. Ready-made strategies and copy trading run the same way."),
     "TRADO Terminal": ("Where it began", "The scalping terminal we launched in November 2023 because existing ones were too slow for options. It grew to eight Indian brokers."),
     "Strategy Lab": ("In the works", "Design a systematic strategy and test it on years of market history before a single rupee is at risk."),
-    "TRADO x WazirX": ("Partnership", "TRADO is a WazirX partner. The same automation engine, built for futures traders on WazirX."),
+    "TRADO x WazirX": ("Partnership", "TRADO is an official automation and API trading partner of WazirX. The same automation engine, built for futures traders on WazirX."),
 }
 
 
@@ -649,7 +649,7 @@ def build():
   </div>
   <div class="grid2">
     <article class="card panel">
-      <span class="tag">Crypto automation</span>
+      <span class="tag">Crypto futures automation</span>
       <h3>Connect by TRADO</h3>
       <p>Your TradingView alert fires, and Connect places the order in your own CoinDCX account. Ready-made strategies and copy trading work the same way.</p>
       <a class="more arrow" href="https://connect.trado.trade" rel="noopener">connect.trado.trade </a>
@@ -678,7 +678,7 @@ def build():
 {CTA}
 """
     page("/", "Shubhendra Gautam | Founder & CEO of TRADO",
-         "Official site of Shubhendra Gautam, IIT Ropar alumnus and Founder & CEO of TRADO, an algorithmic trading technology platform for crypto and derivatives traders.",
+         "Official site of Shubhendra Gautam, IIT Ropar alumnus and Founder & CEO of TRADO, an algo trading and AI automation platform for the crypto derivatives market.",
          body,
          schema=[{"@type": "ProfilePage", "@id": f"{DOMAIN}/#profilepage", "url": f"{DOMAIN}/",
                   "name": "Shubhendra Gautam | Founder & CEO of TRADO", "inLanguage": "en",
