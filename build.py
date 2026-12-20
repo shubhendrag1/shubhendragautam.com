@@ -43,7 +43,8 @@ NAV = [
 # PHOTOS: put the image file in assets/gallery/, then add a line to an album below
 # (or add a new album for a new event). Newest album first.
 #   album = (title, date, one-line description, [(filename, description of the photo), ...])
-#   add "wide" as a fifth item for an album of landscape (group) photos
+#   add "wide" as a fifth item for an album of landscape (group) photos;
+#   in a wide album, add "tall" as a third item to an upright photo
 GALLERY = [
     ("With the 100X.VC team", "July 2026",
      "Catching up with the team at 100X.VC, our first investor, to share where TRADO stands.",
@@ -55,6 +56,32 @@ GALLERY = [
       ("shubhendra-gautam-trado-founder-arms-crossed.jpg", "Shubhendra Gautam standing with arms crossed at the TRADO office"),
       ("shubhendra-gautam-trado-office-standing.jpg", "Shubhendra Gautam standing in the corridor of the TRADO office"),
       ("shubhendra-gautam-trado-office-seated.jpg", "Shubhendra Gautam seated on a stool at the TRADO office")]),
+    ("The TRADO founders", "Team shoot",
+     "The four of us who build TRADO, in the black tees we ended up wearing everywhere.",
+     [("trado-founders-office.jpg", "The four TRADO founders standing together at the office"),
+      ("trado-founders-brick-wall.jpg", "The four TRADO founders with arms crossed against a brick wall"),
+      ("trado-founders-close-up.jpg", "Close-up of the four TRADO founders in TRADO t-shirts")],
+     "wide"),
+    ("Corporate Connect 3.0 at IIT Ropar", "Rupnagar, April 2025",
+     "Back on campus as an industry delegate, hosted by the Department of Electrical Engineering. Photos: IIT Ropar.",
+     [("iit-ropar-corporate-connect-2025-delegates.jpg", "Industry delegates at Corporate Connect 3.0, IIT Ropar, April 2025"),
+      ("iit-ropar-corporate-connect-2025-with-students.jpg", "Delegates and students together at Corporate Connect 3.0, IIT Ropar"),
+      ("iit-ropar-corporate-connect-2025-campus-evening.jpg", "Corporate Connect 3.0 delegates on the IIT Ropar campus in the evening")],
+     "wide"),
+    ("100X.VC Class 12 Pitch Day at BSE", "Mumbai, January 2025",
+     "Pitching TRADO to investors at the BSE International Convention Hall with the rest of the 100X.VC Class 12 cohort.",
+     [("trado-pitch-100x-vc-class-12-pitch-day-bse.jpg", "TRADO's pitch from the podium at the 100X.VC Class 12 VC Pitch Day, BSE, Mumbai", "tall"),
+      ("bse-international-convention-hall-100x-vc-pitch-day.jpg", "The BSE International Convention Hall set up for the 100X.VC Class 12 Pitch Day"),
+      ("trado-founders-100x-vc-class-12-pitch-day.jpg", "The TRADO founders at the 100X.VC Class 12 Pitch Day"),
+      ("trado-founders-at-bse-mumbai.jpg", "The TRADO founders in front of the BSE emblem in Mumbai"),
+      ("100x-vc-class-12-founders-pitch-day-bse.jpg", "Founders of the 100X.VC Class 12 cohort at the Pitch Day")],
+     "wide"),
+    ("Global Fintech Fest 2024", "Mumbai, August 2024",
+     "Three days at India's largest fintech gathering, the year TRADO went there to meet the industry.",
+     [("global-fintech-fest-2024-main-stage.jpg", "The main stage at Global Fintech Fest 2024 in Mumbai"),
+      ("global-fintech-fest-2024-panel-session.jpg", "A panel session at Global Fintech Fest 2024"),
+      ("global-fintech-fest-2024-hall.jpg", "The conference hall at Global Fintech Fest 2024")],
+     "wide"),
 ]
 
 # VIDEOS: add a line for each talk, podcast or explainer. The Videos page and its menu
@@ -461,7 +488,7 @@ def page(path, title, description, body, schema=None, noindex=False, crumb=None)
 <meta name="twitter:site" content="@Shubhendra_07">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="/style.css?v={TODAY}h">
+<link rel="stylesheet" href="/style.css?v={TODAY}i">
 {ld}
 </head>
 <body>
@@ -817,9 +844,11 @@ def build():
         wide = len(album) > 4
         dims = 'width="1600" height="900"' if wide else 'width="933" height="1400"'
         cells = ""
-        for fname, alt in shots:
+        for shot in shots:
+            fname, alt = shot[:2]
+            tall = ' class="tall"' if len(shot) > 2 else ""
             src = f"/assets/gallery/{fname}"
-            cells += f'<a href="{src}"><img src="{src}" alt="{html.escape(alt)}" loading="lazy" {dims}></a>'
+            cells += f'<a href="{src}"{tall}><img src="{src}" alt="{html.escape(alt)}" loading="lazy" {dims}></a>'
             images.append({"@type": "ImageObject", "contentUrl": DOMAIN + src, "caption": alt,
                            "creditText": "Shubhendra Gautam"})
         albums += f"""
