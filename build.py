@@ -222,7 +222,7 @@ Shubhendra Gautam is an Indian technology entrepreneur and the Founder & CEO of 
 
 He studied electrical engineering at IIT Ropar (B.Tech, 2017-2021), where he represented the Robotics Club and led the institute's contingent at the Inter IIT Tech Meet. As a student he co-founded Zynix Technoking, an AI and mixed-reality startup whose voice-controlled smart mirror was featured by HuffPost India in 2019.
 
-He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as an algo trading and AI automation platform for the crypto derivatives market, where traders backtest and execute strategies and trade from a scalping terminal built for algo and API trading. Its no-code, low-latency platform gives traders AI automation tools, an algo strategy marketplace and copy trading, all running automatically in a trader's own exchange account: Connect by TRADO (connect.trado.trade) for CoinDCX, and TRADO x WazirX (wazirx.trado.trade) for WazirX.
+He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as an algo trading and AI automation platform for the crypto derivatives market, where traders backtest and execute strategies and trade from a scalping terminal built for algo and API trading. Its no-code, low-latency platform gives traders AI automation tools, an algo strategy marketplace and a copy trading feature for creating their own copy trading groups, all running in a trader's own account: Connect by TRADO (connect.trado.trade) for CoinDCX, TRADO x WazirX (wazirx.trado.trade) for WazirX, and trado.trade for the Indian derivatives market.
 
 TRADO is backed by 100X.VC (Cohort 12, January 2025), recognised by Startup India, and is an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges, and supplies algo and quant strategies to these official algo partners. TRADO is a technology platform, not a broker, exchange or custodian.
 """
@@ -238,7 +238,7 @@ Shubhendra Gautam works on the systems that turn a trading idea into a live orde
 
 **TRADO.** Shubhendra launched TRADO in November 2023 with Ashish Bedi (COO), as a scalping terminal on a single broker. In February 2024 the company moved to IIT Gandhinagar, where two more IIT Ropar batchmates, Adarsh Kumar (CTO) and Vivek Yadav (CFO), joined as co-founders. They built the first product, TRADO Terminal, because existing terminals were too slow for options scalping. The terminal went on to connect with eight Indian brokers.
 
-TRADO then moved into crypto. Connect by TRADO (connect.trado.trade) is a no-code, low-latency algo trading platform with AI automation tools, an algo strategy marketplace and copy trading for CoinDCX traders. TRADO x WazirX (wazirx.trado.trade) brings the same platform to WazirX traders. TRADO is an official automation and API trading partner of both FIU-registered exchanges, supplies algo and quant strategies to these official algo partners, and is building Strategy Lab, a tool to design and backtest systematic strategies.
+TRADO then moved into crypto. Connect by TRADO (connect.trado.trade) is a no-code, low-latency algo trading platform with AI automation tools, an algo strategy marketplace and a feature for creating copy trading groups, built for CoinDCX traders. TRADO x WazirX (wazirx.trado.trade) brings the same platform to WazirX traders, and trado.trade serves the Indian derivatives market. TRADO is an official automation and API trading partner of both FIU-registered exchanges, supplies algo and quant strategies to these official algo partners, and is building Strategy Lab, a tool to design and backtest systematic strategies.
 
 TRADO joined 100X.VC's twelfth cohort in January 2025 and is recognised under the Government of India's Startup India programme. The company is a technology provider. Orders are placed in the trader's own exchange or broker account, and TRADO is not a broker, an exchange or a custodian.
 
@@ -260,7 +260,7 @@ FAQ = [
      "An Indian technology entrepreneur, IIT Ropar alumnus, and the Founder & CEO of TRADO."),
     ("What is TRADO?",
      "An advanced trading technology provider. It gives traders AI automation tools, a no-code "
-     "low-latency algo trading platform, an algo strategy marketplace and copy trading, with every "
+     "low-latency algo trading platform, an algo strategy marketplace and a copy trading feature for running your own copy trading groups, with every "
      "order placed in the trader's own exchange or broker account."),
     ("Is TRADO a broker?",
      "No. TRADO is software. It does not hold customer funds and is not a broker, exchange or custodian."),
@@ -415,7 +415,7 @@ By late 2024 more than 1,500 traders had placed over 800,000 orders on the termi
 
 ## The move to crypto
 
-Today our main product is [Connect by TRADO](https://connect.trado.trade). It is a no-code, low-latency algo trading platform: a trader can automate their own strategy, run one from the algo marketplace or copy another trader, and every order is placed in the trader's own exchange account. WazirX traders get the same platform at wazirx.trado.trade. We are an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges. More than 2,600 traders are active on it, with over Rs 191 crore of CoinDCX futures volume a month. We are building Strategy Lab so traders can design and test a strategy on historical data before risking money on it.
+Today our main product is [Connect by TRADO](https://connect.trado.trade). It is a no-code, low-latency algo trading platform: a trader can automate their own strategy, run one from the algo marketplace or create their own copy trading group, and every order is placed in the trader's own exchange account. WazirX traders get the same platform at wazirx.trado.trade. We are an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges. More than 2,600 traders are active on it, with over Rs 191 crore of CoinDCX futures volume a month. We are building Strategy Lab so traders can design and test a strategy on historical data before risking money on it.
 
 One thing has stayed constant. TRADO is a technology company. We are not a broker, an exchange or a custodian, and we never hold a trader's funds.
 
@@ -560,8 +560,8 @@ LOG = [
 ]
 
 PRODUCT_COPY = {
-    "Connect by TRADO": ("Crypto futures automation", "No-code algo trading with low latency. Automate your own strategy, pick one from the algo marketplace or copy a trader, and it runs in your own CoinDCX account."),
-    "TRADO Terminal": ("Where it began", "The scalping terminal we launched in November 2023 because existing ones were too slow for options. It grew to eight Indian brokers."),
+    "Connect by TRADO": ("Crypto futures automation", "No-code algo trading with low latency. Automate your own strategy, pick one from the algo marketplace or set up your own copy trading group, and it runs in your own CoinDCX account."),
+    "TRADO Terminal": ("Where it began", "For the Indian derivatives market: the scalping terminal we launched in November 2023 because existing ones were too slow for options. It grew to eight Indian brokers."),
     "Strategy Lab": ("In the works", "Design a systematic strategy and test it on years of market history before a single rupee is at risk."),
     "TRADO x WazirX": ("Partnership", "TRADO is an official automation and API trading partner of WazirX. The same no-code, low-latency algo trading platform, built for futures traders on WazirX."),
 }
@@ -652,7 +652,7 @@ def build():
     <article class="card panel">
       <span class="tag">Crypto futures automation</span>
       <h3>Connect by TRADO</h3>
-      <p>No-code algo trading with low latency. Automate your own strategy, pick one from the algo marketplace or copy a trader, and it runs in your own CoinDCX account.</p>
+      <p>No-code algo trading with low latency. Automate your own strategy, pick one from the algo marketplace or set up your own copy trading group, and it runs in your own CoinDCX account.</p>
       <a class="more arrow" href="https://connect.trado.trade" rel="noopener">connect.trado.trade </a>
     </article>
     <article class="card panel">
