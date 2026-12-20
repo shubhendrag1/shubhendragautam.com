@@ -1,0 +1,37 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 20 December 2026</p>
+  <h1>Backtest before you automate</h1>
+  <p class="lede">What a backtest can and cannot tell you, and how to test a strategy without fooling yourself.</p>
+</header>
+<article class="prose">
+  <p>Most traders who come to automation already have a strategy in their head. It usually sounds like this: &ldquo;when the price breaks the morning range with volume, I go long and trail a stop.&rdquo; They have traded it by hand, they remember the wins, and they want a machine to do it faster.</p>
+  <p>The first thing I ask is whether they have tested it. Usually the answer is no.</p>
+  <h2>What a backtest is</h2>
+  <p>A backtest runs your rules over historical market data and shows what would have happened: every entry, every exit, the profit or loss on each trade. It replaces memory with a record. Memory keeps the good trades. A backtest keeps all of them.</p>
+  <h2>What it can tell you</h2>
+  <p>A backtest answers three questions well.</p>
+  <ul>
+    <li>Did the rule make money at all over a long period, after costs?</li>
+    <li>How bad did it get? The deepest loss from a peak tells you what you would have had to sit through.</li>
+    <li>Does the result depend on a handful of trades? If three trades make the whole profit, you do not have a strategy, you have three lucky days.</li>
+  </ul>
+  <h2>What it cannot tell you</h2>
+  <p>A backtest cannot tell you the future, and it is easy to make one lie.</p>
+  <p>The most common way is tuning. You change a setting, the result improves, you change another, it improves again. After twenty rounds you have a strategy that fits the past perfectly and has learned nothing about the market. This is called overfitting, and every trader does it at least once.</p>
+  <p>The second way is ignoring costs. Fees, slippage and, in futures, funding payments are small on one trade and decisive over a thousand. A strategy that trades often can show a healthy profit before costs and a steady loss after them.</p>
+  <h2>How to test without fooling yourself</h2>
+  <p>The discipline that fixes most of this is simple to describe.</p>
+  <ol>
+    <li>Split your data into three parts before you start. Build the strategy on the first part only.</li>
+    <li>Check it on the second part, which it has never seen. If it falls apart there, it was fitted to the past.</li>
+    <li>Keep the third part locked away and use it once, at the very end, as a final test. If you peek and adjust, it stops being a test.</li>
+    <li>Always judge results after costs.</li>
+    <li>Count the trades. A result built on thirty trades is an anecdote.</li>
+  </ol>
+  <h2>Then, and only then, automate</h2>
+  <p>Automation makes a strategy faster and more consistent. It does not make it better. A rule that loses money by hand will lose it more efficiently when a machine runs it.</p>
+  <p>So the order matters: write the rule down, test it honestly, run it on paper or with a small size, and only then let it trade for you. And decide in advance what would make you switch it off, because the day you need that rule is the day you will least want to follow it.</p>
+  <p>None of this guarantees a profit. Trading derivatives carries a real risk of loss, and a good backtest only tells you that a strategy was worth a careful try.</p>
+  <blockquote><p><a href="/about/">Shubhendra Gautam</a> is the Founder &amp; CEO of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
