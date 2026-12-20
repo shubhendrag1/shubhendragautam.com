@@ -497,7 +497,10 @@ def page(path, title, description, body, schema=None, noindex=False, crumb=None)
 <meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONTS}
 <link rel="stylesheet" href="/style.css?v={TODAY}j">
 {ld}
@@ -681,7 +684,8 @@ def build():
                   "name": "Shubhendra Gautam | Founder & CEO of TRADO", "inLanguage": "en",
                   "dateModified": TODAY, "mainEntity": PERSON},
                  {"@type": "WebSite", "@id": f"{DOMAIN}/#website", "url": f"{DOMAIN}/",
-                  "name": "Shubhendra Gautam", "publisher": {"@id": f"{DOMAIN}/#person"}}])
+                  "name": "Shubhendra Gautam", "alternateName": ["shubhendragautam.com", "Shubhendra Gautam, Founder of TRADO"],
+                  "publisher": {"@id": f"{DOMAIN}/#person"}}])
 
     # About
     facts = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in FACTS)
@@ -951,6 +955,9 @@ def build():
     # Google Search Console ownership file: must stay at the site root
     (OUT / "google0e3b3667e2b0b3d6.html").write_text("google-site-verification: google0e3b3667e2b0b3d6.html")
     shutil.copytree(Path(__file__).parent / "assets", OUT / "assets", dirs_exist_ok=True)
+    # browsers and Google look for these two at the site root
+    for icon in ("favicon.ico", "apple-touch-icon.png"):
+        shutil.copy(Path(__file__).parent / "assets" / icon, OUT / icon)
     print("Built", len(list(OUT.rglob("*.html"))), "pages into", OUT)
 
 
