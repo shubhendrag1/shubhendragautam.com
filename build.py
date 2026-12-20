@@ -212,7 +212,7 @@ BIO_ONE = (
 
 BIO_50 = (
     "Shubhendra Gautam is the Founder & CEO of TRADO, an algo trading and AI automation platform "
-    "for crypto derivatives traders in India, with crypto futures automation for CoinDCX and WazirX. An electrical engineering graduate "
+    "for Indian and crypto derivatives traders, with crypto futures automation for CoinDCX and WazirX. An electrical engineering graduate "
     "of IIT Ropar, he started in robotics before moving to real-time trading systems. TRADO "
     "is backed by 100X.VC and is an official automation and API trading partner of CoinDCX and WazirX."
 )
@@ -222,7 +222,7 @@ Shubhendra Gautam is an Indian technology entrepreneur and the Founder & CEO of 
 
 He studied electrical engineering at IIT Ropar (B.Tech, 2017-2021), where he represented the Robotics Club and led the institute's contingent at the Inter IIT Tech Meet. As a student he co-founded Zynix Technoking, an AI and mixed-reality startup whose voice-controlled smart mirror was featured by HuffPost India in 2019.
 
-He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as an algo trading and AI automation platform for the crypto derivatives market, where traders backtest and execute strategies and trade from a scalping terminal built for algo and API trading. Its no-code, low-latency platform gives traders AI automation tools, an algo strategy marketplace and a copy trading feature for creating their own copy trading groups, all running in a trader's own account: Connect by TRADO (connect.trado.trade) for CoinDCX, TRADO x WazirX (wazirx.trado.trade) for WazirX, Strategy Lab (algo.trado.trade) for creating, backtesting and automating strategies, and trado.trade for the Indian derivatives market.
+He launched TRADO in 2023 and built it with three IIT Ropar batchmates, first as a fast execution terminal for Indian derivatives traders and now as an algo trading and AI automation platform for the Indian and crypto derivatives markets, where traders backtest and execute strategies and trade from a scalping terminal built for algo and API trading. Its no-code, low-latency platform gives traders AI automation tools, an algo strategy marketplace and a copy trading feature for creating their own copy trading groups, all running in a trader's own account: Connect by TRADO (connect.trado.trade) for CoinDCX, TRADO x WazirX (wazirx.trado.trade) for WazirX, Strategy Lab (algo.trado.trade) for creating, backtesting and automating strategies, and trado.trade for the Indian derivatives market.
 
 TRADO is backed by 100X.VC (Cohort 12, January 2025), recognised by Startup India, and is an official automation and API trading partner of CoinDCX and WazirX, both FIU-registered exchanges, and supplies algo and quant strategies to these official algo partners. TRADO is a technology platform, not a broker, exchange or custodian.
 """
@@ -679,7 +679,7 @@ def build():
 {CTA}
 """
     page("/", "Shubhendra Gautam | Founder & CEO of TRADO",
-         "Official site of Shubhendra Gautam, IIT Ropar alumnus and Founder & CEO of TRADO, an algo trading and AI automation platform for the crypto derivatives market.",
+         "Official site of Shubhendra Gautam, IIT Ropar alumnus and Founder & CEO of TRADO, an algo trading and AI automation platform for the Indian and crypto derivatives markets.",
          body,
          schema=[{"@type": "ProfilePage", "@id": f"{DOMAIN}/#profilepage", "url": f"{DOMAIN}/",
                   "name": "Shubhendra Gautam | Founder & CEO of TRADO", "inLanguage": "en",
