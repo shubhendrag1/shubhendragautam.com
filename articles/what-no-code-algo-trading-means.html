@@ -1,0 +1,34 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 21 December 2026</p>
+  <h1>What no-code algo trading actually means</h1>
+  <p class="lede">No-code removes the programming. It does not remove the thinking. Here is what stays your job.</p>
+</header>
+<article class="prose">
+  <p>&ldquo;No-code algo trading&rdquo; is one of those phrases that sounds like a promise. Build a strategy without writing a line of code, switch it on, and let it run. The first half is true. The second half is where people get hurt.</p>
+  <p>I build these tools for a living, so I want to be precise about what they do and what they leave to you.</p>
+  <h2>What an algo is</h2>
+  <p>An algo is a set of rules a computer can follow without asking you anything. When to enter, how much to buy or sell, when to exit with a profit, when to exit with a loss. If any of those four is missing, you do not have an algo. You have an idea.</p>
+  <p>For years the only way to hand those rules to a computer was to program them. That kept most retail traders out. They had rules, often good ones, and no way to express them.</p>
+  <h2>What no-code changes</h2>
+  <p>A no-code platform lets you state the rules in the terms you already think in: indicators, price levels, time of day, position size, stop and target. You pick conditions and connect them. The platform turns that into something a machine can run, test it on historical data, and then send the orders when the conditions are met.</p>
+  <p>So the skill that is no longer required is programming. Nothing else is removed.</p>
+  <h2>What stays your job</h2>
+  <ul>
+    <li><strong>The rule itself.</strong> A platform will happily automate a bad rule. It has no opinion about your strategy.</li>
+    <li><strong>Precision.</strong> &ldquo;Buy when it looks strong&rdquo; cannot be automated. &ldquo;Buy when the 15-minute close is above the previous day&rsquo;s high&rdquo; can. Writing rules this exactly is hard, and it is the most useful thing automation forces you to do.</li>
+    <li><strong>Testing.</strong> A rule that has never been run on past data is a guess. I wrote about this in <a href="/writing/backtest-before-you-automate/">Backtest before you automate</a>.</li>
+    <li><strong>Risk.</strong> How much you put on one trade, and how much you can lose in a day before the system stops, are decisions only you can make. Set them before the first live order.</li>
+    <li><strong>Watching.</strong> Automated does not mean unattended. Markets change, connections drop, and a strategy that worked for six months can stop working. Someone has to notice.</li>
+  </ul>
+  <h2>Three questions to ask any platform</h2>
+  <ol>
+    <li><strong>Can I test before I trade?</strong> If you cannot backtest a strategy and then run it on paper, you are being asked to test with real money.</li>
+    <li><strong>Are the test results after costs?</strong> Fees, slippage and funding decide whether a frequent strategy survives. I cover them in <a href="/writing/costs-that-decide-a-crypto-futures-strategy/">The costs that decide a crypto futures strategy</a>.</li>
+    <li><strong>Where does my money sit?</strong> A technology platform should send orders to your own account at a registered exchange or broker. It should not hold your funds.</li>
+  </ol>
+  <h2>Who it is for</h2>
+  <p>No-code automation suits a trader who already has a rule, follows it badly by hand, and wants consistency. It removes hesitation, fatigue and the temptation to skip a trade after two losses.</p>
+  <p>It does not suit someone looking for a strategy to be handed to them. The tool is a faster way to do what you have decided. It cannot decide for you.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
