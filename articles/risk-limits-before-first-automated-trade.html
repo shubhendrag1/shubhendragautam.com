@@ -1,0 +1,26 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 22 December 2026</p>
+  <h1>Five risk limits to set before your first automated trade</h1>
+  <p class="lede">An algo does exactly what it is told, including the wrong thing, at full speed. Limits are how you stay in control.</p>
+</header>
+<article class="prose">
+  <p>A person trading by hand makes mistakes slowly. An automated strategy can make the same mistake twenty times before you have opened the app. Speed is the reason to automate, and it is also the risk.</p>
+  <p>These five limits should be decided and written down before the first live order. None of them depends on what the strategy is.</p>
+  <h2>1. Risk per trade</h2>
+  <p>Decide how much of your capital one losing trade is allowed to cost. Many traders keep this to a small fraction of the account, so that a long run of losses is survivable. Whatever number you choose, the position size should follow from it: the distance to your stop decides how large the position can be, not the other way round.</p>
+  <h2>2. A stop on every position</h2>
+  <p>Every entry needs an exit for when it is wrong, placed at the same time as the entry. A strategy that &ldquo;usually comes back&rdquo; without a stop works until the one time it does not, and with leverage that one time can take the account.</p>
+  <h2>3. A daily loss limit</h2>
+  <p>Set a loss for the day at which the system stops opening new trades. This protects you from the two things a per-trade stop cannot: a day when the market does not suit the strategy at all, and a fault that makes the system trade repeatedly.</p>
+  <h2>4. A cap on exposure</h2>
+  <p>Limit how many positions can be open at once and how much total leverage they add up to. Five positions in five coins are often one position in practice, because crypto markets tend to fall together. Count them as one when you set the cap.</p>
+  <h2>5. A kill switch</h2>
+  <p>Know exactly how to stop everything: pause the strategy, cancel open orders, close positions. Find the button before you need it, and test it on a paper account. If the only way to stop your automation is to log in somewhere and hunt through menus, you do not have a kill switch.</p>
+  <h2>Leverage changes all five</h2>
+  <p>In futures, leverage multiplies the effect of every decision above. A move that would cost 1% without leverage costs 10% at ten times. If your stop sits beyond the price at which the exchange would liquidate the position, the stop will never be reached. Check that for every strategy.</p>
+  <h2>Write them down</h2>
+  <p>Limits that live in your head get moved in the middle of a bad day. Put the numbers in the strategy settings where the system enforces them, and keep a note of what they are and why. Review them when the account size changes, not when a trade is open.</p>
+  <p>Test the strategy first (<a href="/writing/backtest-before-you-automate/">Backtest before you automate</a>), run it on paper (<a href="/writing/paper-trading-before-real-money/">Paper trading</a>), and only then go live with these limits in place.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
