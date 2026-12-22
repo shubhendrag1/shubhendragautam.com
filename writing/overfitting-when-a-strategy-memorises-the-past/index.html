@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060c">
+<title>Overfitting: when a strategy memorises the past | Shubhendra Gautam</title>
+<meta name="description" content="How overfitting happens in backtests, the warning signs, and five ways to defend a trading strategy against it. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<link rel="canonical" href="https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/">
+<link rel="alternate" type="application/rss+xml" title="Shubhendra Gautam: Writing" href="https://shubhendragautam.com/feed.xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="Overfitting: when a strategy memorises the past | Shubhendra Gautam">
+<meta property="og:description" content="How overfitting happens in backtests, the warning signs, and five ways to defend a trading strategy against it. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<meta property="og:url" content="https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/">
+<meta property="og:image" content="https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css?v=2026-12-20j">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/#article",
+   "headline": "Overfitting: when a trading strategy memorises the past",
+   "description": "How overfitting happens in backtests, the warning signs, and five ways to defend a trading strategy against it. By Shubhendra Gautam, Founder & CEO of TRADO.",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/",
+   "url": "https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/",
+   "image": "https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam",
+    "url": "https://shubhendragautam.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://shubhendragautam.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Overfitting: when a strategy memorises the past",
+     "item": "https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/">Journey</a><a href="/trado/">TRADO</a><a href="/writing/" aria-current="page">Writing</a><a href="/gallery/">Photos</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 22 December 2026</p>
+  <h1>Overfitting: when a strategy memorises the past</h1>
+  <p class="lede">The better a backtest looks after tuning, the more suspicious you should be. Here is how to tell learning from memorising.</p>
+</header>
+<article class="prose">
+  <p>Imagine a student who gets last year&rsquo;s exam paper and memorises the answers. On that paper they score full marks. On this year&rsquo;s paper they fail, because they learned the answers and not the subject.</p>
+  <p>A trading strategy can do exactly the same thing with historical prices. It is called overfitting, and it is the most common reason a strategy that looked excellent in testing loses money live.</p>
+  <h2>How it happens</h2>
+  <p>Nobody sets out to overfit. It happens one reasonable step at a time.</p>
+  <p>You test a moving-average strategy. It makes a little. You change the period from 20 to 23 and it makes more. You add a filter that skips Mondays, because Mondays lost. You add a second filter for a volatile month that hurt the result. Each change improves the backtest. Each change also ties the strategy more tightly to events that will never repeat in the same way.</p>
+  <p>After enough changes you are no longer describing how the market behaves. You are describing what happened.</p>
+  <h2>The warning signs</h2>
+  <ul>
+    <li><strong>Many settings, few trades.</strong> Ten adjustable settings and eighty trades means each setting was fitted on a handful of examples.</li>
+    <li><strong>Oddly specific values.</strong> A period of 23 that works while 22 and 24 fail is a coincidence, not a discovery. A real edge survives small changes.</li>
+    <li><strong>Rules you cannot explain.</strong> If you cannot say why skipping Mondays should work, it probably does not.</li>
+    <li><strong>A curve that is too smooth.</strong> Real strategies have bad months. A backtest without any has usually been tuned until they disappeared.</li>
+    <li><strong>It works on one coin only.</strong> A rule about market behaviour should hold, at least roughly, on similar markets.</li>
+  </ul>
+  <h2>How to defend against it</h2>
+  <ol>
+    <li><strong>Hold data back.</strong> Build on one period, check on a second the strategy has never seen, and keep a third locked for one final test. This is the single most effective defence, and I describe it in <a href="/writing/backtest-before-you-automate/">Backtest before you automate</a>.</li>
+    <li><strong>Prefer fewer settings.</strong> Every setting you add is another chance to fit noise. If two versions perform alike, keep the simpler one.</li>
+    <li><strong>Test the neighbours.</strong> Change each setting a little in both directions. If the result collapses, the edge was never there.</li>
+    <li><strong>Start from a reason.</strong> Begin with an idea about why a pattern should exist, then test it. Searching thousands of combinations for whatever scores highest finds coincidences very efficiently.</li>
+    <li><strong>Count your attempts.</strong> If you tried two hundred variations, the best one looks good partly by luck. Expect it to do worse live than its backtest.</li>
+  </ol>
+  <h2>A note on AI</h2>
+  <p>AI tools can generate and test strategy ideas far faster than a person. That makes them very good at producing hypotheses, and very good at overfitting if nobody holds data back. The speed is useful only when the test at the end is honest. Let the machine propose. Let untouched data decide.</p>
+  <h2>The uncomfortable rule</h2>
+  <p>When a change makes the backtest better, ask whether it made the strategy better or only made the past look better. If you cannot tell, the unseen data will tell you. That is what it is for.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
+
+</main>
+<footer class="site"><div class="inner">
+  <div class="row">
+    <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a><a href="https://algo.trado.trade" rel="me noopener">Strategy Lab</a><a href="https://wazirx.trado.trade" rel="me noopener">TRADO x WazirX</a></nav>
+    <a class="built" href="https://www.trado.trade" rel="noopener">Founder of <img src="/assets/trado-logo-white.svg" alt="TRADO" width="93" height="22"></a>
+  </div>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam &middot; Last updated 2026-12-20</p>
+</div></footer>
+</body>
+</html>

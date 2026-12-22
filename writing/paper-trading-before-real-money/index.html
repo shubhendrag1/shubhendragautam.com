@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060c">
+<title>Paper trading: the step between a backtest and real money | Shubhendra Gautam</title>
+<meta name="description" content="What paper trading shows that a backtest cannot, what it still gets wrong, and how to run a paper test properly before going live. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<link rel="canonical" href="https://shubhendragautam.com/writing/paper-trading-before-real-money/">
+<link rel="alternate" type="application/rss+xml" title="Shubhendra Gautam: Writing" href="https://shubhendragautam.com/feed.xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="Paper trading: the step between a backtest and real money | Shubhendra Gautam">
+<meta property="og:description" content="What paper trading shows that a backtest cannot, what it still gets wrong, and how to run a paper test properly before going live. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<meta property="og:url" content="https://shubhendragautam.com/writing/paper-trading-before-real-money/">
+<meta property="og:image" content="https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css?v=2026-12-20j">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://shubhendragautam.com/writing/paper-trading-before-real-money/#article",
+   "headline": "Paper trading: the step between a backtest and real money",
+   "description": "What paper trading shows that a backtest cannot, what it still gets wrong, and how to run a paper test properly before going live. By Shubhendra Gautam, Founder & CEO of TRADO.",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://shubhendragautam.com/writing/paper-trading-before-real-money/",
+   "url": "https://shubhendragautam.com/writing/paper-trading-before-real-money/",
+   "image": "https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam",
+    "url": "https://shubhendragautam.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://shubhendragautam.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Paper trading: the step between a backtest and real money",
+     "item": "https://shubhendragautam.com/writing/paper-trading-before-real-money/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/">Journey</a><a href="/trado/">TRADO</a><a href="/writing/" aria-current="page">Writing</a><a href="/gallery/">Photos</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 22 December 2026</p>
+  <h1>Paper trading: the step between a backtest and real money</h1>
+  <p class="lede">A backtest tells you what would have happened. Paper trading tells you what happens now, with nothing at stake.</p>
+</header>
+<article class="prose">
+  <p>A strategy that passes a backtest has cleared one hurdle. It worked on data that already exists. The next question is whether it works on data that does not exist yet, and there is a way to find out without risking money.</p>
+  <h2>What paper trading is</h2>
+  <p>Paper trading runs your strategy on live market prices and records every order as if it were real, without sending anything to the exchange. You get entries, exits and a running profit and loss. Your account balance does not move.</p>
+  <h2>What it shows that a backtest cannot</h2>
+  <ul>
+    <li><strong>Behaviour on unseen data.</strong> The market over the next four weeks was not available when you built the strategy. It is the cleanest test you can get.</li>
+    <li><strong>Whether the rules are complete.</strong> Live markets produce situations nobody wrote a rule for: a gap, a pause in trading, two signals in the same minute. Paper trading exposes the missing rule while it is still free.</li>
+    <li><strong>How often it really trades.</strong> A strategy that looked calm in a summary table can feel very different when it fires nine times before lunch.</li>
+    <li><strong>How you react.</strong> Watching five paper losses in a row tells you whether you would have switched the system off. If you would, the strategy is not yet one you can run.</li>
+  </ul>
+  <h2>What it still gets wrong</h2>
+  <p>Paper trading is closer to reality than a backtest, but it is not reality.</p>
+  <ul>
+    <li><strong>Fills are assumed.</strong> A paper order fills at the price on screen. A real order of any size moves the market a little and can fill worse.</li>
+    <li><strong>There is no fear.</strong> Decisions are easy when nothing is at stake. Real losses change behaviour.</li>
+    <li><strong>The sample is short.</strong> A few weeks of paper trading covers one kind of market. It cannot replace years of historical testing. It adds to it.</li>
+  </ul>
+  <h2>How to run a paper test properly</h2>
+  <ol>
+    <li><strong>Decide the length before you start.</strong> A fixed number of weeks or a fixed number of trades, whichever comes later.</li>
+    <li><strong>Do not change the rules midway.</strong> If you adjust the strategy, the test starts again from zero.</li>
+    <li><strong>Compare it with the backtest.</strong> Win rate, average trade and the size of losing runs should be in the same range. A large gap means the backtest was too optimistic.</li>
+    <li><strong>Include costs.</strong> A paper result without fees and slippage flatters every strategy. See <a href="/writing/costs-that-decide-a-crypto-futures-strategy/">The costs that decide a crypto futures strategy</a>.</li>
+    <li><strong>Go live small.</strong> When the paper test matches the backtest, start with the smallest size you can and compare real fills with paper fills before increasing.</li>
+  </ol>
+  <h2>The order that works</h2>
+  <p>Backtest first, on data split so the strategy cannot memorise it. Then paper trade on live prices. Then trade small. Each step is cheaper than the one after it, which is the reason to do them in that order.</p>
+  <p>The first step is covered in <a href="/writing/backtest-before-you-automate/">Backtest before you automate</a>.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
+
+</main>
+<footer class="site"><div class="inner">
+  <div class="row">
+    <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a><a href="https://algo.trado.trade" rel="me noopener">Strategy Lab</a><a href="https://wazirx.trado.trade" rel="me noopener">TRADO x WazirX</a></nav>
+    <a class="built" href="https://www.trado.trade" rel="noopener">Founder of <img src="/assets/trado-logo-white.svg" alt="TRADO" width="93" height="22"></a>
+  </div>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam &middot; Last updated 2026-12-20</p>
+</div></footer>
+</body>
+</html>

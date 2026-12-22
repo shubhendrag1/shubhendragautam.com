@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Shubhendra Gautam: Writing</title>
+  <link>https://shubhendragautam.com/writing/</link>
+  <atom:link href="https://shubhendragautam.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Notes on trading systems, crypto markets in India and building a company, by Shubhendra Gautam, Founder &amp; CEO of TRADO.</description>
+  <language>en</language>
+  <item>
+   <title>Overfitting: when a strategy memorises the past</title>
+   <link>https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/overfitting-when-a-strategy-memorises-the-past/</guid>
+   <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+   <description>How overfitting happens in backtests, the warning signs, and five ways to defend a trading strategy against it.</description>
+  </item>
+  <item>
+   <title>Five risk limits to set before your first automated trade</title>
+   <link>https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/</guid>
+   <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+   <description>Risk per trade, stops, a daily loss limit, an exposure cap and a kill switch: the limits to set before an algo places its first live order.</description>
+  </item>
+  <item>
+   <title>Paper trading: the step between a backtest and real money</title>
+   <link>https://shubhendragautam.com/writing/paper-trading-before-real-money/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/paper-trading-before-real-money/</guid>
+   <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+   <description>What paper trading shows that a backtest cannot, what it still gets wrong, and how to run a paper test properly before going live.</description>
+  </item>
+  <item>
+   <title>What no-code algo trading actually means</title>
+   <link>https://shubhendragautam.com/writing/what-no-code-algo-trading-means/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/what-no-code-algo-trading-means/</guid>
+   <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+   <description>No-code algo trading removes the programming, not the thinking. What these platforms do, what stays your job, and three questions to ask any of them.</description>
+  </item>
+  <item>
+   <title>The costs that decide a crypto futures strategy</title>
+   <link>https://shubhendragautam.com/writing/costs-that-decide-a-crypto-futures-strategy/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/costs-that-decide-a-crypto-futures-strategy/</guid>
+   <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+   <description>Fees, slippage and funding are small on one trade and decisive over a thousand. How each works in crypto futures and how to count them.</description>
+  </item>
+  <item>
+   <title>Backtest before you automate</title>
+   <link>https://shubhendragautam.com/writing/backtest-before-you-automate/</link>
+   <guid isPermaLink="true">https://shubhendragautam.com/writing/backtest-before-you-automate/</guid>
+   <pubDate>Sun, 20 Dec 2026 04:00:00 +0000</pubDate>
+   <description>What a backtest can and cannot tell you, and how to test a trading strategy without fooling yourself before you automate it.</description>
+  </item>
+ </channel>
+</rss>

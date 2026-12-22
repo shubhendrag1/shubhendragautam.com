@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060c">
+<title>Five risk limits to set before your first automated trade | Shubhendra Gautam</title>
+<meta name="description" content="Risk per trade, stops, a daily loss limit, an exposure cap and a kill switch: the limits to set before an algo places its first live order. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<link rel="canonical" href="https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/">
+<link rel="alternate" type="application/rss+xml" title="Shubhendra Gautam: Writing" href="https://shubhendragautam.com/feed.xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="Five risk limits to set before your first automated trade | Shubhendra Gautam">
+<meta property="og:description" content="Risk per trade, stops, a daily loss limit, an exposure cap and a kill switch: the limits to set before an algo places its first live order. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<meta property="og:url" content="https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/">
+<meta property="og:image" content="https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css?v=2026-12-20j">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/#article",
+   "headline": "Five risk limits to set before your first automated trade",
+   "description": "Risk per trade, stops, a daily loss limit, an exposure cap and a kill switch: the limits to set before an algo places its first live order. By Shubhendra Gautam, Founder & CEO of TRADO.",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/",
+   "url": "https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/",
+   "image": "https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam",
+    "url": "https://shubhendragautam.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://shubhendragautam.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Five risk limits to set before your first automated trade",
+     "item": "https://shubhendragautam.com/writing/risk-limits-before-first-automated-trade/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/">Journey</a><a href="/trado/">TRADO</a><a href="/writing/" aria-current="page">Writing</a><a href="/gallery/">Photos</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 22 December 2026</p>
+  <h1>Five risk limits to set before your first automated trade</h1>
+  <p class="lede">An algo does exactly what it is told, including the wrong thing, at full speed. Limits are how you stay in control.</p>
+</header>
+<article class="prose">
+  <p>A person trading by hand makes mistakes slowly. An automated strategy can make the same mistake twenty times before you have opened the app. Speed is the reason to automate, and it is also the risk.</p>
+  <p>These five limits should be decided and written down before the first live order. None of them depends on what the strategy is.</p>
+  <h2>1. Risk per trade</h2>
+  <p>Decide how much of your capital one losing trade is allowed to cost. Many traders keep this to a small fraction of the account, so that a long run of losses is survivable. Whatever number you choose, the position size should follow from it: the distance to your stop decides how large the position can be, not the other way round.</p>
+  <h2>2. A stop on every position</h2>
+  <p>Every entry needs an exit for when it is wrong, placed at the same time as the entry. A strategy that &ldquo;usually comes back&rdquo; without a stop works until the one time it does not, and with leverage that one time can take the account.</p>
+  <h2>3. A daily loss limit</h2>
+  <p>Set a loss for the day at which the system stops opening new trades. This protects you from the two things a per-trade stop cannot: a day when the market does not suit the strategy at all, and a fault that makes the system trade repeatedly.</p>
+  <h2>4. A cap on exposure</h2>
+  <p>Limit how many positions can be open at once and how much total leverage they add up to. Five positions in five coins are often one position in practice, because crypto markets tend to fall together. Count them as one when you set the cap.</p>
+  <h2>5. A kill switch</h2>
+  <p>Know exactly how to stop everything: pause the strategy, cancel open orders, close positions. Find the button before you need it, and test it on a paper account. If the only way to stop your automation is to log in somewhere and hunt through menus, you do not have a kill switch.</p>
+  <h2>Leverage changes all five</h2>
+  <p>In futures, leverage multiplies the effect of every decision above. A move that would cost 1% without leverage costs 10% at ten times. If your stop sits beyond the price at which the exchange would liquidate the position, the stop will never be reached. Check that for every strategy.</p>
+  <h2>Write them down</h2>
+  <p>Limits that live in your head get moved in the middle of a bad day. Put the numbers in the strategy settings where the system enforces them, and keep a note of what they are and why. Review them when the account size changes, not when a trade is open.</p>
+  <p>Test the strategy first (<a href="/writing/backtest-before-you-automate/">Backtest before you automate</a>), run it on paper (<a href="/writing/paper-trading-before-real-money/">Paper trading</a>), and only then go live with these limits in place.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
+
+</main>
+<footer class="site"><div class="inner">
+  <div class="row">
+    <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a><a href="https://algo.trado.trade" rel="me noopener">Strategy Lab</a><a href="https://wazirx.trado.trade" rel="me noopener">TRADO x WazirX</a></nav>
+    <a class="built" href="https://www.trado.trade" rel="noopener">Founder of <img src="/assets/trado-logo-white.svg" alt="TRADO" width="93" height="22"></a>
+  </div>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam &middot; Last updated 2026-12-20</p>
+</div></footer>
+</body>
+</html>
