@@ -21,6 +21,16 @@ TEMPLATE = "backtest-before-you-automate"
 
 # slug, page title, schema headline, meta description (BY is appended), list blurb, date
 ARTICLES = [
+    ("investing-is-not-safe-trading-is-not-gambling",
+     "Investing is not safe and trading is not gambling",
+     "Investing is not safe and trading is not gambling: how risk actually works",
+     "Why \u201cinvesting is safe\u201d and \u201ctrading is gambling\u201d are both wrong, and the four things that actually decide how much risk you are taking.",
+     "Both labels are wrong. How risk actually works.", "2026-12-22"),
+    ("what-does-crypto-mean-to-you",
+     "What does \u201ccrypto\u201d mean to you?",
+     "What does \u201ccrypto\u201d mean to you? Five kinds of crypto trader",
+     "Holder, spot trader, futures trader, systematic trader, follower: five kinds of crypto trader, what each is really doing and what each needs.",
+     "Five kinds of crypto trader and what each needs.", "2026-12-22"),
     ("overfitting-when-a-strategy-memorises-the-past",
      "Overfitting: when a strategy memorises the past",
      "Overfitting: when a trading strategy memorises the past",
@@ -60,26 +70,32 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
+BACK = '  <p><a href="/writing/">&larr; All writing</a></p>'
+
+
+def body_of(idx):
+    """Article body with a read-next link to the next (older) article, wrapping round."""
+    slug = ARTICLES[idx][0]
+    body = (ROOT / "articles" / f"{slug}.html").read_text().strip()
+    nxt = ARTICLES[(idx + 1) % len(ARTICLES)]
+    link = f'  <p><strong>Read next:</strong> <a href="/writing/{nxt[0]}/">{esc(nxt[1])}</a></p>\n'
+    assert BACK in body, slug
+    return body.replace(BACK, link + BACK)
+
+
 def build_pages():
     t_slug, t_title, t_head, t_desc, _, t_date = ARTICLES[-1]
-    body = (ROOT / "articles" / f"{t_slug}.html").read_text().strip()
-    built = PUB / "writing" / t_slug / "index.html"
-    saved = ROOT / "articles" / "_shell.html"  # page frame, kept so a rebuild cannot lose it
-    if built.exists() and body in built.read_text():
-        shell = built.read_text().replace(body, "@@BODY@@")
-        saved.write_text(shell)
-    else:
-        shell = saved.read_text()
-        built.parent.mkdir(parents=True, exist_ok=True)
-        built.write_text(shell.replace("@@BODY@@", body))
+    shell = (ROOT / "articles" / "_shell.html").read_text()  # page frame of the first article
     t_full = t_desc + BY
-    for slug, title, head, desc, _, date in ARTICLES[:-1]:
+    for idx, (slug, title, head, desc, _, date) in enumerate(ARTICLES):
         full = desc + BY
-        s = (shell.replace(t_head, head)
+        s = shell
+        if slug != t_slug:
+            s = (s.replace(t_head, head)
                   .replace(esc(t_full), esc(full)).replace(t_full, full)
                   .replace(t_title, title).replace(t_slug, slug)
                   .replace(f'{t_date}"', f'{date}"'))
-        s = s.replace("@@BODY@@", (ROOT / "articles" / f"{slug}.html").read_text().strip())
+        s = s.replace("@@BODY@@", body_of(idx))
         out = PUB / "writing" / slug
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(s)
@@ -94,6 +110,8 @@ def update_writing_index():
     p = PUB / "writing" / "index.html"
     s = p.read_text()
     s = re.sub(r'    <li class="panel"><a href="/writing/[a-z0-9-]+/">.*?</li>\n', "", s)
+    for gone in ("What does &quot;crypto&quot; mean to you?", "Investing is not safe and trading is not gambling"):
+        s = re.sub(r'<li class="panel"><span class="soon">Coming soon</span><strong>' + re.escape(gone) + r'</strong>.*?</li>', "", s)
     anchor = '    <li class="panel"><a href="/journey/">'
     assert anchor in s
     s = s.replace(anchor, "".join(li(a[0], a[1], a[4]) for a in ARTICLES) + anchor)
