@@ -1,0 +1,57 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 24 December 2026</p>
+  <h1>Are crypto trading bots legal in India?</h1>
+  <p class="lede">Yes. No Indian law bans trading crypto through a bot or an API. The law looks at the trade, the tax and the exchange, not at whether a person or a program placed the order.</p>
+</header>
+<article class="prose">
+  <p>I get asked this more than any other question, usually by someone who has already built a strategy and is nervous about switching it on. The short answer is above. The longer answer is that four separate sets of rules touch a trading bot in India, and none of them was written with crypto bots in mind. I run TRADO, which builds algo trading software, so I deal with these rules every week. This is general information, not legal or tax advice.</p>
+
+  <h2>The four rules that matter</h2>
+
+  <h3>Is it legal to trade crypto in India at all?</h3>
+  <p>Yes. Crypto is not legal tender in India, so you cannot pay for things with it as you would with rupees, but holding and trading it is allowed. The clearest sign is that the Income Tax Act has taxed it since April 2022 as a &ldquo;virtual digital asset&rdquo;. A government does not write a tax rate for something it has banned.</p>
+
+  <h3>Does any law ban automated or API trading in crypto?</h3>
+  <p>No. There is no Indian law or regulation that prohibits placing crypto orders through software. Indian exchanges publish APIs and issue API keys so that customers can do exactly this. If an exchange gives you an official API, automated trading is something it supports.</p>
+
+  <h3>Do SEBI&rsquo;s algo trading rules apply to crypto bots?</h3>
+  <p>No. SEBI&rsquo;s framework for retail algo trading covers stocks and derivatives traded on recognised stock exchanges through brokers. Crypto is not a SEBI-regulated security, so the approval and registration steps in that framework do not apply to a crypto bot. The other side of this is that you also get none of SEBI&rsquo;s investor protection. I have written separately about <a href="/writing/india-retail-algo-rules-what-a-platform-must-build/">what those stock-market rules require</a>.</p>
+
+  <h3>Which exchanges can I legally run a bot on?</h3>
+  <p>Use an exchange registered with the Financial Intelligence Unit (FIU-IND). Since March 2023, businesses that offer crypto services to people in India fall under the anti money laundering law. They must register with FIU-IND, verify their customers and report suspicious transactions. In late 2023 the FIU issued notices to several offshore exchanges that had not registered, and their websites were blocked in India for a period. Some of them have since registered. An unregistered exchange can be cut off with little warning, and your bot and your funds are stuck with it.</p>
+
+  <h2>Tax: where most people go wrong</h2>
+
+  <h3>How are a bot&rsquo;s crypto trades taxed?</h3>
+  <p>Gains from selling a virtual digital asset are taxed at a flat 30%, plus surcharge and cess. You cannot deduct expenses other than the purchase cost, and a loss on one asset cannot be set off against a gain on another or carried forward. There is also 1% TDS on the sale value above a yearly threshold. A bot does not change any of this. It only increases the number of trades the rules apply to.</p>
+
+  <h3>Why does a bot make tax harder?</h3>
+  <p>A bot can make hundreds of small trades a month. Each sale is a separate taxable event, and because losses cannot be set off, a strategy that is roughly flat before tax can owe tax on its winning trades while its losing trades count for nothing. On spot trading, the 1% TDS on every sale also locks up capital for a strategy that trades often. Work this out before you go live, because it can turn a profitable backtest into a losing strategy.</p>
+
+  <h3>Are crypto futures taxed the same way as spot?</h3>
+  <p>This is unsettled. The 30% rule is written for the transfer of a virtual digital asset. A futures contract is a contract on the price, and many tax professionals treat profit from it as business income, taxed at your slab rate with expenses and losses allowed. Others take the stricter view. There is no clear official ruling I can point you to, so ask a chartered accountant who handles crypto clients and follow one position consistently.</p>
+
+  <h2>What is not fine, with or without a bot</h2>
+
+  <h3>What should I never do with a trading bot?</h3>
+  <p>Four things. Do not hand your money or your exchange login to someone who promises fixed returns from a &ldquo;bot&rdquo;; most fraud in this area looks exactly like that. Do not give an API key withdrawal permission, because a trading bot only needs permission to trade. Do not use a bot to wash trade or to place and cancel orders to move a price; exchanges ban it in their terms and it can be treated as fraud. And do not run a bot on an exchange that has not registered with FIU-IND.</p>
+
+  <h3>Is a bot that manages other people&rsquo;s money legal?</h3>
+  <p>That is a different activity from automating your own account, and it is much riskier legally. Pooling other people&rsquo;s money, or trading their accounts for a fee or a profit share, can fall under rules on collective investment, portfolio management or unregulated deposits, depending on how it is set up. If you want to do this, get proper legal advice first. Tools such as copy trading work differently: each person&rsquo;s money stays in their own exchange account and they choose to mirror the trades.</p>
+
+  <h2>A short checklist</h2>
+  <ul>
+    <li>The exchange is registered with FIU-IND.</li>
+    <li>You connect through the exchange&rsquo;s official API.</li>
+    <li>The API key can trade but cannot withdraw, and is locked to known IP addresses where the exchange allows it.</li>
+    <li>Your funds stay in your own exchange account.</li>
+    <li>You can export every trade for your tax return.</li>
+    <li>You have <a href="/writing/backtest-before-you-automate/">backtested</a> the strategy after fees and tax, and <a href="/writing/paper-trading-before-real-money/">paper traded</a> it before using real money.</li>
+  </ul>
+
+  <h2>Where this could change</h2>
+  <p>India has no dedicated crypto law yet. The position today comes from tax law, the anti money laundering rules and RBI&rsquo;s public caution, and any of these can change in a Budget or a notification. Check the current rules with your exchange and a tax professional before you rely on anything written here, including this page. For the wider set of questions on getting started, see <a href="/writing/crypto-algo-trading-india-questions/">Crypto algo trading in India: 15 common questions</a>.</p>
+
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is legal, tax or investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>

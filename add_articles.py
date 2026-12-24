@@ -21,6 +21,7 @@ TEMPLATE = "backtest-before-you-automate"
 
 # slug, page title, schema headline, meta description (BY is appended), list blurb, date
 ARTICLES = [
+    ("are-crypto-trading-bots-legal-in-india", "Are crypto trading bots legal in India?", "Are crypto trading bots legal in India? Rules, tax and what to avoid", "Crypto trading bots are legal in India. What applies: the 30% tax and 1% TDS, FIU-registered exchanges, why SEBI's algo rules do not cover crypto, and what is not allowed.", "Yes. The rules that apply, the tax trap, and what is not allowed.", "2026-12-24"),
     ("crypto-algo-trading-india-questions", "Crypto algo trading in India: 15 common questions, answered plainly", "Crypto algo trading in India: 15 common questions answered", "What crypto algo trading is, what you need to start in India, what it costs, how to test a strategy and how to choose a platform. Short, plain answers.", "What it is, what you need, what it costs and how to choose a platform.", "2026-12-24"),
     ("funding-rate-arbitrage-26-exchanges", "Funding-rate arbitrage looks like free money. One study tested the 20 biggest gaps.", "Funding-rate arbitrage across 26 exchanges: what a 2026 study found", "A 2026 study of funding rates on 26 crypto exchanges simulated the 20 largest cross-exchange gaps with costs. 8 made money and 12 lost. What that means for traders.", "Same coin, different funding on each exchange. Why most of that gap is not profit.", "2026-12-24"),
     ("crypto-trend-factor-re-audit", "A published crypto trend factor was re-checked. 4.07% a week became 0.05%.", "A published crypto trend factor, re-audited: 4.07% a week became 0.05%", "A 2026 re-audit rebuilt a well-known crypto trend factor from its own code. What changed, why one coin decides the result, and what traders should check in their own backtests.", "What a 2026 re-audit of a famous crypto factor found, and what it means for your backtest.", "2026-12-24"),
@@ -186,7 +187,7 @@ def update_home():
     p.write_text(s)
 
 
-FAQ_SLUGS = ("crypto-algo-trading-india-questions",)
+FAQ_SLUGS = ("crypto-algo-trading-india-questions", "are-crypto-trading-bots-legal-in-india")
 
 
 def plain(fragment):
