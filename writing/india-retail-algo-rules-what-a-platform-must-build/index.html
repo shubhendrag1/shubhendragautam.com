@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05060c">
+<title>How India’s retail algo rules change what a platform must build | Shubhendra Gautam</title>
+<meta name="description" content="SEBI’s retail algo framework has applied to every stock broker since 1 April 2026. What the rules say, the timeline, and the seven things they force a trading platform to build. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<link rel="canonical" href="https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/">
+<link rel="alternate" type="application/rss+xml" title="Shubhendra Gautam: Writing" href="https://shubhendragautam.com/feed.xml">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shubhendra Gautam">
+<meta property="og:title" content="How India’s retail algo rules change what a platform must build | Shubhendra Gautam">
+<meta property="og:description" content="SEBI’s retail algo framework has applied to every stock broker since 1 April 2026. What the rules say, the timeline, and the seven things they force a trading platform to build. By Shubhendra Gautam, Founder &amp; CEO of TRADO.">
+<meta property="og:url" content="https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/">
+<meta property="og:image" content="https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Shubhendra Gautam, Founder and CEO of TRADO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Shubhendra_07">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css?v=2026-12-20j">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/#article",
+   "headline": "How India’s retail algo trading rules change what a platform must build",
+   "description": "SEBI’s retail algo framework has applied to every stock broker since 1 April 2026. What the rules say, the timeline, and the seven things they force a trading platform to build. By Shubhendra Gautam, Founder & CEO of TRADO.",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "en",
+   "mainEntityOfPage": "https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/",
+   "url": "https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/",
+   "image": "https://shubhendragautam.com/assets/shubhendra-gautam-founder-ceo-trado.jpg",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam",
+    "url": "https://shubhendragautam.com/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shubhendragautam.com/#person",
+    "name": "Shubhendra Gautam"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shubhendragautam.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://shubhendragautam.com/writing/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How India’s retail algo rules change what a platform must build",
+     "item": "https://shubhendragautam.com/writing/india-retail-algo-rules-what-a-platform-must-build/"
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">SG</span>Shubhendra Gautam</a>
+  <nav aria-label="Main"><a href="/about/">About</a><a href="/journey/">Journey</a><a href="/trado/">TRADO</a><a href="/writing/" aria-current="page">Writing</a><a href="/gallery/">Photos</a><a href="/press/">Press</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 24 December 2026</p>
+  <h1>How India&rsquo;s retail algo rules change what a platform must build</h1>
+  <p class="lede">Since 1 April 2026 every stock broker in India has had to follow SEBI&rsquo;s retail algo framework. Most commentary treats it as a compliance story. For anyone building trading software it is an engineering specification.</p>
+</header>
+<article class="prose">
+  <p>For years, retail algo trading in India ran in a grey zone. A trader took an API key from a broker, connected it to a script, a charting alert or a third-party tool, and orders flowed. Nobody at the exchange could tell which of those orders came from a person and which from a program, or whose program it was.</p>
+  <p>SEBI&rsquo;s circular of 4 February 2025, &ldquo;Safer participation of retail investors in Algorithmic trading&rdquo;, ended that. This article sets out what the rules say, when they took effect, and what they force a platform to build. I have kept to what the circulars and the brokers&rsquo; own published guidance say, and I say so where a detail comes from a broker&rsquo;s summary and not from the regulator&rsquo;s text.</p>
+
+  <h2>The timeline</h2>
+  <ul>
+    <li><strong>4 February 2025.</strong> SEBI issues the framework, to take effect on 1 August 2025.</li>
+    <li><strong>July 2025.</strong> The exchanges publish their detailed operating rules. SEBI moves the start date to 1 October 2025.</li>
+    <li><strong>30 September 2025.</strong> SEBI lets brokers that are ready go live on 1 October and gives the rest a glide path: apply to register an algo product by 31 October, complete registration by 30 November, and take part in an exchange mock session by 3 January 2026. A broker that missed these could not onboard new retail clients for API-based algo trading from 5 January 2026.</li>
+    <li><strong>1 April 2026.</strong> The framework applies to all stock brokers.</li>
+  </ul>
+
+  <h2>What the rules say, in plain words</h2>
+  <ol>
+    <li><strong>The broker is responsible.</strong> The broker is the principal. Any algo provider or fintech that sends orders through the broker&rsquo;s API is treated as the broker&rsquo;s agent. Complaints about algo trading go to the broker.</li>
+    <li><strong>Providers must be empanelled.</strong> SEBI does not regulate algo providers directly. They have to be empanelled with the exchanges, and brokers may work only with empanelled providers.</li>
+    <li><strong>Every algo order carries an identity.</strong> Each algo needs the exchange&rsquo;s permission, and each algo order carries a unique identifier issued by the exchange. Changing an approved algo needs approval again.</li>
+    <li><strong>Open APIs are gone.</strong> API access needs a key specific to the vendor and client, a static IP address whitelisted by the broker, OAuth-based login and two-factor authentication.</li>
+    <li><strong>Self-coders get a lighter path, up to a limit.</strong> A retail investor who writes their own algo has to register it only above an orders-per-second threshold. SEBI left the number to the exchanges; brokers&rsquo; guidance on the NSE standards puts it at 10 orders per second. A registered personal algo may be used only by the investor&rsquo;s immediate family.</li>
+    <li><strong>White box and black box are treated differently.</strong> A white box algo has logic that is disclosed and can be replicated. A black box algo does not, and its provider must be a SEBI-registered Research Analyst and keep a research report for each algo.</li>
+    <li><strong>Exchanges can switch an algo off.</strong> Exchanges must test algos, monitor them after trading, and be able to use a kill switch on a specific algo ID.</li>
+  </ol>
+
+  <h2>What this forces a platform to build</h2>
+  <h3>1. An integration with each broker, not a generic bridge</h3>
+  <p>The old pattern was one connector that worked with any broker&rsquo;s API key. Under a principal and agent model, the platform is an extension of a specific broker and inherits that broker&rsquo;s obligations. Each broker relationship becomes a product decision with its own onboarding, approval and audit. A platform that cannot name the brokers it is empanelled to work with has nothing to plug in.</p>
+  <h3>2. Strategy identity as a first-class object</h3>
+  <p>If every order must carry the identifier of an approved algo, the platform needs a registry: which strategy, which version, which approval, which ID. A user editing a parameter is no longer a trivial event, because a changed strategy may no longer be the approved one. Versioning, which most retail tools treated as a nice extra, becomes part of the order path.</p>
+  <h3>3. Execution from known addresses</h3>
+  <p>Static IP whitelisting changes architecture. Orders have to leave from an address the broker has on file. Brokers&rsquo; published guidance allows a primary and one optional secondary address, changeable about once a week. That rules out placing orders from wherever a script happens to be running, and it rules out the most common retail setup of all: a chart alert that fires a webhook straight at a broker. The alert comes from the charting service&rsquo;s shared servers, not from the trader&rsquo;s registered address, so it has to pass through the broker&rsquo;s own integration, the trader&rsquo;s own fixed server or an empanelled platform.</p>
+  <h3>4. A login flow built for daily friction</h3>
+  <p>OAuth and two-factor authentication mean a person approves access; a stored password does not. A platform has to handle expired sessions gracefully: tell the user before the market opens, never fail silently, and never leave a position unmanaged because a token lapsed overnight.</p>
+  <h3>5. Rate control that the user can see</h3>
+  <p>A threshold of 10 orders per second sounds generous until a strategy places a basket, attaches stops and targets to each leg and then modifies them. The platform needs a throttle that queues and prioritises orders, exits before entries, and shows the trader when they are near the limit.</p>
+  <h3>6. Explainable strategies by default</h3>
+  <p>The white box and black box split rewards platforms where the user can see the rules. A no-code builder whose logic can be read and reproduced sits naturally on the white box side. A marketplace selling strategies whose logic is hidden is selling research, and the seller needs the registration that goes with it.</p>
+  <h3>7. An off switch and a record</h3>
+  <p>If an exchange can stop one algo by its ID, the platform must be able to do the same, faster: stop one strategy, for one user or all of them, and show afterwards exactly what was sent and why. Logs stop being a debugging aid and become evidence.</p>
+
+  <h2>What the rules do not cover</h2>
+  <p>The framework is addressed to recognised stock exchanges and stock brokers. It does not cover crypto. Crypto exchanges in India are not regulated by SEBI. Since March 2023 they have been reporting entities under the anti-money-laundering law and register with the Financial Intelligence Unit, and in February 2026 the government told Parliament that virtual digital assets remain unregulated. I found no Indian rule written specifically for algo or API trading on crypto exchanges.</p>
+  <p>My own view is that this is a gap in timing, not in direction. The questions the securities regulator asked are the right ones for any market: who is responsible for an automated order, can it be identified, and can it be stopped. A platform that serves both markets is better off building one standard and meeting it everywhere than building a strict product and a loose one.</p>
+
+  <h2>What traders should take from it</h2>
+  <ul>
+    <li>If a tool places orders through your broker, ask whether its provider is empanelled and which brokers it is approved with.</li>
+    <li>If you run your own code, you need a fixed address, a daily login and an eye on your order rate.</li>
+    <li>If you buy a strategy whose rules you cannot see, check that the seller is a registered Research Analyst.</li>
+    <li>If you trade crypto, none of this protects you yet, so hold your platform to the same questions yourself.</li>
+  </ul>
+
+  <h2>Sources and limits</h2>
+  <p>The rules are still being refined, and exchanges issue clarifications often. Check the current circulars before relying on any detail here.</p>
+  <ul>
+    <li>SEBI circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013 of 4 February 2025: <a href="https://www.sebi.gov.in/legal/circulars/feb-2025/safer-participation-of-retail-investors-in-algorithmic-trading_91614.html" rel="noopener">sebi.gov.in</a>.</li>
+    <li>SEBI circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/132 of 30 September 2025, for the timeline and glide path: <a href="https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759232056254.pdf" rel="noopener">sebi.gov.in (PDF)</a>.</li>
+    <li>The 10 orders-per-second threshold and the static IP details come from brokers&rsquo; published summaries of the NSE implementation standards, for example <a href="https://zerodha.com/z-connect/general/a-comprehensive-overview-of-nses-circular-on-the-new-retail-algo-trading-framework" rel="noopener">Zerodha&rsquo;s overview</a> and its <a href="https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip" rel="noopener">static IP guidance</a>. I have not quoted the exchange circulars directly.</li>
+    <li>The government&rsquo;s February 2026 statement on virtual digital assets, as reported by <a href="https://www.businesstoday.in/personal-finance/tax/story/crypto-still-unregulated-but-under-tax-and-enforcement-radar-finmin-in-parliament-514849-2026-02-05" rel="noopener">Business Today</a>.</li>
+  </ul>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. This article is a summary for general understanding, not legal or investment advice.</p></blockquote>
+  <p><strong>Read next:</strong> <a href="/writing/investing-is-not-safe-trading-is-not-gambling/">Investing is not safe and trading is not gambling</a></p>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
+
+</main>
+<footer class="site"><div class="inner">
+  <div class="row">
+    <nav aria-label="Profiles"><a href="https://www.linkedin.com/in/shubhendragautam/" rel="me noopener">LinkedIn</a><a href="https://x.com/Shubhendra_07" rel="me noopener">X</a><a href="https://github.com/shubhendrag1" rel="me noopener">GitHub</a><a href="https://www.instagram.com/shubhendra_gautam_/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@shubhendragautam" rel="me noopener">YouTube</a><a href="https://www.trado.trade" rel="me noopener">TRADO</a><a href="https://connect.trado.trade" rel="me noopener">Connect by TRADO</a><a href="https://algo.trado.trade" rel="me noopener">Strategy Lab</a><a href="https://wazirx.trado.trade" rel="me noopener">TRADO x WazirX</a></nav>
+    <a class="built" href="https://www.trado.trade" rel="noopener">Founder of <img src="/assets/trado-logo-white.svg" alt="TRADO" width="93" height="22"></a>
+  </div>
+  <p>Shubhendra Gautam is the Founder &amp; CEO of TRADO (Windigotrade Pvt Ltd). TRADO is a technology platform, not a broker, exchange or custodian. Nothing on this site is investment advice.</p>
+  <p class="fine">&copy; 2026 Shubhendra Gautam &middot; Last updated 2026-12-20</p>
+</div></footer>
+</body>
+</html>
