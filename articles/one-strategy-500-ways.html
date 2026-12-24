@@ -1,0 +1,76 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 24 December 2026</p>
+  <h1>We tested one strategy 500 ways. Here is what survived.</h1>
+  <p class="lede">One simple idea, 500 settings, three separate stretches of market. The version that looked best was not the surprise. What happened to the runners-up was.</p>
+</header>
+<article class="prose">
+  <p>Every trader who backtests ends up doing the same thing: try a setting, look at the result, try another. After fifty tries one of them looks excellent. The question nobody can answer from that one result is whether the setting is good or whether it was simply the luckiest of fifty.</p>
+  <p>So we ran the experiment properly, on TRADO&rsquo;s Strategy Lab, and wrote down the rules before looking at any result.</p>
+
+  <h2>The setup</h2>
+  <ul>
+    <li><strong>The idea.</strong> A moving-average crossover, about the plainest trend strategy there is. Buy when a fast average crosses above a slow one, sell short when it crosses below. A stop based on recent volatility, and a profit target set as a multiple of the stop.</li>
+    <li><strong>The 500 versions.</strong> Five fast averages, five slow averages, four stop distances and five targets. Every combination: 5 &times; 5 &times; 4 &times; 5 = 500.</li>
+    <li><strong>The market.</strong> Perpetual futures on five large coins: BTC, ETH, SOL, BNB and XRP.</li>
+    <li><strong>The costs.</strong> CoinDCX&rsquo;s INR futures fees including GST, slippage of 0.05% on every market fill, and funding. Risk of 1% of the account per trade, no compounding.</li>
+    <li><strong>Three periods, decided in advance.</strong> 2025 to search in. January to April 2026 to check on, which no version was tuned on. May to August 2026 locked away for one final test of one version.</li>
+  </ul>
+
+  <h2>First result: on 15-minute bars, all 500 lost</h2>
+  <p>We began on 15-minute bars, because that is where most new traders begin. Not one of the 500 versions made money in 2025. The best of them lost about 70% of the account. In January to April 2026 all 500 lost again.</p>
+  <p>The idea was not the problem. The versions were making hundreds of trades a year, and every trade paid fees and slippage on the way in and on the way out. No setting could out-earn that toll. Changing parameters on a strategy whose costs exceed its edge is rearranging furniture in a house that is on fire.</p>
+  <p>This is the least glamorous finding and probably the most useful one: <strong>before you tune anything, check that the average trade is larger than the cost of making it.</strong></p>
+
+  <h2>Second result: on 4-hour bars, almost everything worked</h2>
+  <p>We moved the same 500 versions to 4-hour bars. Fewer trades, bigger moves, the same costs.</p>
+  <ul>
+    <li>In 2025, <strong>426 of the 500 made money</strong>. The middle version made about 14%. The best made 56.7%.</li>
+    <li>157 versions made more than 20%.</li>
+  </ul>
+  <p>If you had run only a handful of these and stopped at a good one, you would have a beautiful backtest and no way to know what it was worth. With 426 winners out of 500, finding a winner proves nothing. The market trended in 2025 and a trend strategy got paid.</p>
+
+  <h2>Third result: the ranking did not hold</h2>
+  <p>Then we ran all 500, unchanged, on January to April 2026.</p>
+  <ul>
+    <li>349 of the 500 made money. Of the 426 that had been profitable in 2025, 322 were profitable again: about three in four.</li>
+    <li>Of the 157 that had made more than 20% in 2025, only 24 did so again. Another 24 lost money.</li>
+    <li>The second-best version of 2025 finished 326th out of 500, with a gain of under 2%. The third-best lost money and finished 394th.</li>
+    <li>The ten best versions of 2025 had a typical rank of 317th out of 500 in the new period, below the middle of the pack.</li>
+    <li>The top tenth of 2025 performers did worse on the new data, on average, than the second, third and fourth tenths.</li>
+  </ul>
+  <p>Across all 500, the link between a version&rsquo;s 2025 result and its 2026 result was weak: a rank correlation of 0.34, where 1 would mean the order was preserved and 0 would mean no relationship at all. Past performance told you something, and far less than the backtest report suggested.</p>
+
+  <h2>What did carry over</h2>
+  <p>Individual settings did not hold their rank. Broad regions did.</p>
+  <ul>
+    <li>Versions with the fastest-reacting slow average (40 bars) were profitable 61% of the time in 2025 and only 31% of the time afterwards.</li>
+    <li>Versions with a slower one (100 bars) were profitable 99% of the time in 2025 and 91% afterwards.</li>
+    <li>The tightest stop was the weakest choice in both periods.</li>
+  </ul>
+  <p>The useful output of 500 backtests was a map of where the strategy is fragile, and no single best setting. &ldquo;Slower averages and wider stops hold up; twitchy ones do not&rdquo; is a conclusion you can reason about. &ldquo;20, 80, 2.5, 5&rdquo; is a lottery ticket.</p>
+
+  <h2>The final test</h2>
+  <p>We had committed to testing exactly one version on the locked period: the 2025 winner. It was also one of the few top performers that held up in early 2026, where it made 25.9% and ranked 13th.</p>
+  <ul>
+    <li>2025, the search period: <strong>+56.7%</strong> over twelve months, 119 trades.</li>
+    <li>January to April 2026, the check: <strong>+25.9%</strong> over four months, 39 trades.</li>
+    <li>May to August 2026, the locked test: <strong>+6.9%</strong> over four months, 44 trades, with a drawdown of 15% along the way.</li>
+  </ul>
+  <p>Still positive, and a long way from the number that made it the winner. A trader who sized their expectations on 56.7% a year would have spent the summer of 2026 watching a 15% drawdown and wondering what broke. Nothing broke. The first number was the best of 500 draws and the last one was a single honest draw.</p>
+  <p>Forty-four trades is also thin evidence. I would not call this strategy proven on that sample, and I would not call it failed either.</p>
+
+  <h2>What I take from it</h2>
+  <ol>
+    <li><strong>Check costs before parameters.</strong> If every version loses, the timeframe or the idea is wrong and no setting will rescue it.</li>
+    <li><strong>Count your attempts.</strong> A result that is the best of 500 needs to be discounted far more than a result that is the only one you tried.</li>
+    <li><strong>Judge on data the search never saw.</strong> And keep a second untouched period for one final look, because the moment you choose between versions using the check period, it stops being unseen.</li>
+    <li><strong>Prefer regions to peaks.</strong> Ask which broad choices keep working, and distrust a setting whose neighbours do badly.</li>
+    <li><strong>Expect the live number to be lower.</strong> Plan position size and patience around the unseen-data result.</li>
+  </ol>
+
+  <h2>Limits of this experiment</h2>
+  <p>This is one strategy family, five coins and twenty months of one market. A different idea or a different period would give different numbers, and nothing here says moving-average crossovers are a good or bad way to trade. Prices are Binance futures data with CoinDCX&rsquo;s fee schedule applied, exchange rules such as lot sizes are today&rsquo;s applied to the whole period, and returns are simulated and not compounded. It is a demonstration of method, and none of it is a recommendation.</p>
+  <p>For the reasoning behind the method, see <a href="/writing/overfitting-when-a-strategy-memorises-the-past/">Overfitting: when a strategy memorises the past</a> and <a href="/writing/costs-that-decide-a-crypto-futures-strategy/">The costs that decide a crypto futures strategy</a>.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>

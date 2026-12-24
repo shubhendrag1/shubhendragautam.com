@@ -21,6 +21,16 @@ TEMPLATE = "backtest-before-you-automate"
 
 # slug, page title, schema headline, meta description (BY is appended), list blurb, date
 ARTICLES = [
+    ("one-strategy-500-ways",
+     "We tested one strategy 500 ways. Here is what survived.",
+     "We tested one trading strategy 500 ways: what survived unseen data",
+     "One moving-average strategy, 500 settings, three separate periods of crypto futures data. How many looked profitable, how many held up, and what the best one did on a locked final test.",
+     "500 settings of one strategy, and what happened to the winners on unseen data.", "2026-12-24"),
+    ("india-retail-algo-rules-what-a-platform-must-build",
+     "How India\u2019s retail algo rules change what a platform must build",
+     "How India\u2019s retail algo trading rules change what a platform must build",
+     "SEBI\u2019s retail algo framework has applied to every stock broker since 1 April 2026. What the rules say, the timeline, and the seven things they force a trading platform to build.",
+     "SEBI\u2019s framework read as an engineering specification.", "2026-12-24"),
     ("investing-is-not-safe-trading-is-not-gambling",
      "Investing is not safe and trading is not gambling",
      "Investing is not safe and trading is not gambling: how risk actually works",
