@@ -1,0 +1,71 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 24 December 2026</p>
+  <h1>Crypto algo trading in India: 15 common questions, answered plainly</h1>
+  <p class="lede">What crypto algo trading is, what you need to start, what it costs, how to test a strategy, and how to choose a platform. Short answers first, with links to the longer explanation.</p>
+</header>
+<article class="prose">
+  <p>I run TRADO, which builds algo trading software, so I get these questions every week. The answers below are written to be useful whichever tool you end up using. Where I mention TRADO, I say so.</p>
+
+  <h2>The basics</h2>
+  <h3>What is crypto algo trading?</h3>
+  <p>Crypto algo trading means a program places your crypto trades by following rules you set in advance. The rules say when to enter, how much to trade and when to exit. The program watches the market all day and acts when the conditions are met, so you do not have to sit at the screen.</p>
+
+  <h3>How does a crypto trading algo actually place an order?</h3>
+  <p>The algo connects to your own exchange account through an API key. When your rule triggers, the software sends an order to the exchange in your name. Your money stays in your exchange account. A properly set-up key can trade but cannot withdraw funds.</p>
+
+  <h3>Do I need to know how to code?</h3>
+  <p>No. There are three common routes. You can pick a ready-made strategy from a marketplace, build your own rules on a no-code platform, or write code in a language such as Python. No-code removes the programming, but choosing the rules, testing them and setting risk limits stay your job. More in <a href="/writing/what-no-code-algo-trading-means/">What no-code algo trading actually means</a>.</p>
+
+  <h3>What is the difference between algo trading and copy trading?</h3>
+  <p>In algo trading a set of rules decides the trades. In copy trading a person decides, and their trades are repeated on your account at the size you choose. Copy trading is simpler to start, but you are relying on that person&rsquo;s judgment and you usually cannot test it beforehand the way you can test a rule.</p>
+
+  <h2>Getting started</h2>
+  <h3>What do I need to start crypto algo trading in India?</h3>
+  <p>You need four things: an account on an exchange that offers API access, a strategy with written rules, a platform or program that runs those rules, and risk limits decided before the first live order. Start with paper trading, then a small live size.</p>
+
+  <h3>Can I automate a TradingView strategy on an Indian crypto exchange?</h3>
+  <p>Yes. A TradingView alert can be sent as a message, called a webhook, to a platform that turns it into an order on your exchange account. This is one common way to automate, alongside ready-made strategies and strategies you build and test yourself.</p>
+
+  <h3>How much money do I need?</h3>
+  <p>There is no fixed minimum, but two things set a practical floor: the exchange&rsquo;s minimum order size, and fees. With a very small account, fees and slippage take a large share of every trade. Decide first how much you can lose on one trade, usually a small fixed percentage of the account, and size from there.</p>
+
+  <h2>Testing</h2>
+  <h3>How do I know if a strategy works before risking money?</h3>
+  <p>Test it in three steps. Backtest it on past data with all costs included. Check it on a period of data it was not tuned on. Then paper trade it on live prices. A strategy that only looks good in the first step has probably memorised the past. See <a href="/writing/backtest-before-you-automate/">Backtest before you automate</a> and <a href="/writing/overfitting-when-a-strategy-memorises-the-past/">Overfitting</a>.</p>
+
+  <h3>What is paper trading?</h3>
+  <p>Paper trading runs your strategy on live market prices with pretend money. It shows how the strategy behaves in real time, including delays and missed signals, which a backtest cannot show. It still does not show real slippage or your own reaction to losses. See <a href="/writing/paper-trading-before-real-money/">Paper trading</a>.</p>
+
+  <h3>Why do backtests look better than live results?</h3>
+  <p>Three usual reasons. The settings were tuned until the past looked good. The test left out fees, slippage or funding. Or the test used information that was not available at the time of the trade. In one experiment we ran, the best of 500 versions of a strategy lost most of its edge on data it had not seen: <a href="/writing/one-strategy-500-ways/">We tested one strategy 500 ways</a>.</p>
+
+  <h2>Costs and risk</h2>
+  <h3>What does crypto futures algo trading cost?</h3>
+  <p>Four costs matter: the exchange&rsquo;s trading fee on every order, slippage between the price you expected and the price you got, funding payments while you hold a perpetual futures position, and any platform fee. Each is small on one trade and decisive over a thousand. See <a href="/writing/costs-that-decide-a-crypto-futures-strategy/">The costs that decide a crypto futures strategy</a>.</p>
+
+  <h3>Is crypto algo trading profitable?</h3>
+  <p>It can be, and many automated strategies still lose money. Automation makes a strategy consistent and fast. It does not make a weak strategy good. Leverage in futures makes both gains and losses larger, and a liquidation can remove the whole margin on a position. Nobody can promise a return.</p>
+
+  <h3>What risk limits should an algo have?</h3>
+  <p>At least five: a maximum loss per trade, a stop on every position, a daily loss limit that pauses trading, a cap on total exposure, and a kill switch you can reach quickly. Details in <a href="/writing/risk-limits-before-first-automated-trade/">Five risk limits to set before your first automated trade</a>.</p>
+
+  <h2>Choosing a platform</h2>
+  <h3>How do I choose a crypto algo trading platform in India?</h3>
+  <p>Check six things before you connect an account: where your money sits, which exchanges it works with, whether the backtest includes every cost, whether you can paper trade first, what risk controls are built in, and what the company claims. In question form:</p>
+  <ul>
+    <li><strong>Where does my money sit?</strong> It should stay in your own exchange account, and the API key should not allow withdrawals.</li>
+    <li><strong>Which exchanges does it work with?</strong> Prefer an exchange that is registered in India and that you already use.</li>
+    <li><strong>Does the backtest include every cost?</strong> Fees, slippage and funding, at the rates your exchange actually charges.</li>
+    <li><strong>Can I paper trade first?</strong> On live prices, for as long as I want.</li>
+    <li><strong>What risk controls are built in?</strong> Stops, daily limits and a way to stop everything.</li>
+    <li><strong>Who is behind it and what do they claim?</strong> Be careful with any tool that promises a return.</li>
+  </ul>
+
+  <h3>What does TRADO offer for crypto algo trading?</h3>
+  <p>Disclosure: this is my company. TRADO is an algo trading and AI automation platform for the Indian and crypto derivatives markets. For crypto futures it has three products. <a href="https://connect.trado.trade" rel="noopener">Connect</a> is built with CoinDCX and <a href="https://wazirx.trado.trade" rel="noopener">WazirX &times; Trado</a> is built with WazirX; both offer ready-made strategies, copy trading and automation of your own signals on your exchange account. <a href="https://algo.trado.trade" rel="noopener">Trado Algo Lab</a> is for creating a strategy in plain words, backtesting it after costs and paper trading it. TRADO is a technology provider. It is not a broker or an investment adviser, and it does not hold customer funds. More on the <a href="/trado/">TRADO page</a>.</p>
+
+  <h2>A note on rules and tax</h2>
+  <p>Rules and tax treatment for crypto in India have changed several times and differ between spot and derivatives. Check the current position with your exchange and a tax professional before you trade. For how India regulates retail algo trading in the stock market, which is a separate set of rules, see <a href="/writing/india-retail-algo-rules-what-a-platform-must-build/">India&rsquo;s retail algo rules</a>.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>
