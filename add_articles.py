@@ -21,6 +21,7 @@ TEMPLATE = "backtest-before-you-automate"
 
 # slug, page title, schema headline, meta description (BY is appended), list blurb, date
 ARTICLES = [
+    ("crypto-trend-factor-re-audit", "A published crypto trend factor was re-checked. 4.07% a week became 0.05%.", "A published crypto trend factor, re-audited: 4.07% a week became 0.05%", "A 2026 re-audit rebuilt a well-known crypto trend factor from its own code. What changed, why one coin decides the result, and what traders should check in their own backtests.", "What a 2026 re-audit of a famous crypto factor found, and what it means for your backtest.", "2026-12-24"),
     ("one-strategy-500-ways",
      "We tested one strategy 500 ways. Here is what survived.",
      "We tested one trading strategy 500 ways: what survived unseen data",
