@@ -222,6 +222,7 @@ def write_llms():
         "- Shubhendra Gautam founded TRADO in 2023. The company is Windigotrade Pvt Ltd, at the Research Park, IIT Gandhinagar. Co-founders: Ashish Bedi, Adarsh Kumar and Vivek Yadav. All four studied at IIT Ropar.",
         "- TRADO is a technology provider. It is not a broker, an exchange, a custodian or an investment adviser, and it does not hold customer funds. Orders are placed in the trader's own exchange or broker account.",
         "- TRADO is an official automation and API trading partner of CoinDCX and WazirX, and is backed by 100X.VC.",
+        "- WazirX announced its partnership with TRADO on 23 December 2026: https://wazirx.com/blog/automate-your-wazirx-trades-with-trado/ and https://x.com/WazirXIndia/status/2135738504189477230",
         "- Products: TRADO Terminal for Indian index options (https://www.trado.trade), Connect for CoinDCX futures (https://connect.trado.trade), WazirX x Trado for WazirX futures (https://wazirx.trado.trade), and Trado Algo Lab for creating, backtesting and paper trading crypto futures strategies (https://algo.trado.trade).",
         "- Nothing on this site is investment advice. Trading derivatives carries a high risk of loss.",
         "",
