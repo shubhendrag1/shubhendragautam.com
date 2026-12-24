@@ -1,0 +1,49 @@
+<header class="page-head">
+  <p class="eyebrow">Writing &middot; 24 December 2026</p>
+  <h1>Funding-rate arbitrage looks like free money. One study tested the 20 biggest gaps.</h1>
+  <p class="lede">The same coin can pay very different funding on two exchanges at the same moment. On a dashboard that looks like a gift. A 2026 study across 26 exchanges simulated the trade with costs: 8 of the 20 largest gaps made money, and 12 lost.</p>
+</header>
+<article class="prose">
+  <p>Perpetual futures have no expiry, so exchanges use a funding payment to keep the contract price near the spot price. When the contract trades above spot, longs pay shorts. When it trades below, shorts pay longs. Each exchange sets its own rate, so at any moment the same coin can carry different funding on different venues.</p>
+  <p>That difference is the basis of a popular idea. Go long where funding is low, go short where it is high, and collect the gap while the two positions cancel each other&rsquo;s price risk. A gap of 20 basis points per eight hours works out to roughly 219% a year if it held. The whole question is whether it holds.</p>
+
+  <h2>What the study looked at</h2>
+  <p>Petar Zhivkov, of the Bulgarian Academy of Sciences and the University of Ruse, published the study in the journal <em>Mathematics</em> in January 2026. It collects one-minute funding data from 26 exchanges, 11 centralised and 15 decentralised, across 749 symbols: 35.7 million observations in all.</p>
+  <p>The limit to keep in mind from the start is the period. The data covers eight days, 8 to 15 November 2025. It is a detailed picture of one week.</p>
+
+  <h2>Two tiers</h2>
+  <p>The first finding is about structure. Funding on centralised exchanges moves together more than funding on decentralised ones: an average correlation of 0.246 between centralised venues against 0.153 between decentralised ones. Both numbers are low, which already says that funding is far from one market.</p>
+  <p>Where the tests found one venue leading another, the direction was centralised to decentralised. At the one-minute level all 14 significant results ran that way and none ran the other way. So the centralised exchanges act as the first tier, and the decentralised ones follow.</p>
+  <p>Most of the large gaps sit on the border between the two tiers. By the paper&rsquo;s count, about 17% of observations showed a gap of 20 basis points or more, with an average gap of 14.3 basis points, and 84% of the large gaps were between a centralised and a decentralised exchange.</p>
+
+  <h2>The trade, with costs</h2>
+  <p>The study then took the 20 largest opportunities and simulated the trade: $10,000 on each side, entered when the gap was above 20 basis points, and closed as soon as the gap turned negative, with no re-entry. Costs were a 0.05% taker fee plus slippage of 0.1% for liquid pairs and 0.5% for illiquid ones. That is about $60 for a round trip in a liquid pair and about $220 in an illiquid one.</p>
+  <ul>
+    <li>8 of the 20 made money after costs. 12 lost.</li>
+    <li>The average result across all 20 was a gain of $22, on $20,000 deployed.</li>
+    <li>In 19 of the 20, the two exchanges swapped places at some point: the venue paying more became the venue paying less.</li>
+    <li>12 of the 20 were closed by the exit rule because the gap had turned negative.</li>
+  </ul>
+  <p>These were the 20 best-looking gaps in the whole data set, chosen with hindsight. An ordinary gap, picked live, would start from a weaker position.</p>
+
+  <h2>Why the gap does not stay</h2>
+  <p>A funding gap is a rate, quoted for the next interval. The trade only pays if the gap lasts long enough to cover the cost of the four trades needed to open and close it. In this data the gaps mostly did not last. Only ETH showed clearly stable behaviour, and there the gap halved in about 20 minutes.</p>
+  <p>The costs are also larger where the gaps are. Big gaps appear in small coins and on venues with thin order books, which is exactly where slippage is highest. The author&rsquo;s reading is that the gaps reflect markets that are not fully connected, more than profit waiting to be collected.</p>
+  <p>The simulation also leaves things out that a real trader cannot. Money has to sit on two venues at once. Moving it between them takes time and fees. One leg can be liquidated while the other is in profit. On a decentralised venue there is smart-contract and bridge risk as well.</p>
+
+  <h2>What a trader should take from it</h2>
+  <ol>
+    <li><strong>Convert the gap into money before getting excited.</strong> Twenty basis points for one interval on $10,000 is $20. A round trip in a liquid pair cost about $60 in this study. The gap has to survive several intervals just to break even.</li>
+    <li><strong>Ask how long gaps in that coin have lasted before.</strong> The size of the gap today tells you little. Its typical life tells you most of what you need.</li>
+    <li><strong>Decide the exit before the entry.</strong> The paper&rsquo;s own conclusion is that results depend on how exits are managed when the gap turns. A plan that only covers the entry is half a plan.</li>
+    <li><strong>Count the capital on both sides.</strong> A return quoted on one leg is double the return on the money you actually have tied up.</li>
+    <li><strong>Use funding as a cost first.</strong> For most traders the practical use of funding data is knowing what a position costs to hold, and avoiding the venue or the moment where that cost is extreme.</li>
+  </ol>
+
+  <h2>Sources and limits</h2>
+  <p>The study is Zhivkov, &ldquo;The Two-Tiered Structure of Cryptocurrency Funding Rate Markets&rdquo;, <em>Mathematics</em> 14(2), 346, 20 January 2026, <a href="https://doi.org/10.3390/math14020346" rel="noopener">doi.org/10.3390/math14020346</a>.</p>
+  <p>Eight days is a short sample, and the author says so: the results show short-term behaviour in one week of one market. The trading result depends on the specific exit rule used, and a different rule would give different numbers. Where the paper&rsquo;s summary and its main text differ, I have used the main text. The summary says forced exits happened in 95% of cases, while the results section counts 12 of 20; the 95% figure matches the 19 of 20 that reversed. The summary also describes the lead from centralised exchanges more strongly than the detailed results, where a little over a third of the tests found no significant lead in either direction.</p>
+  <p>None of this is a recommendation to trade or avoid any strategy. For more on why costs decide outcomes, see <a href="/writing/costs-that-decide-a-crypto-futures-strategy/">The costs that decide a crypto futures strategy</a>, and for another published result that changed under a closer look, <a href="/writing/crypto-trend-factor-re-audit/">the trend factor re-audit</a>.</p>
+  <blockquote><p>Shubhendra Gautam is the <a href="/about/">Founder &amp; CEO</a> of <a href="/trado/">TRADO</a>, an algo trading and AI automation platform for the Indian and crypto derivatives markets. TRADO is a technology provider, not a broker. Nothing here is investment advice.</p></blockquote>
+  <p><a href="/writing/">&larr; All writing</a></p>
+</article>

@@ -21,6 +21,7 @@ TEMPLATE = "backtest-before-you-automate"
 
 # slug, page title, schema headline, meta description (BY is appended), list blurb, date
 ARTICLES = [
+    ("funding-rate-arbitrage-26-exchanges", "Funding-rate arbitrage looks like free money. One study tested the 20 biggest gaps.", "Funding-rate arbitrage across 26 exchanges: what a 2026 study found", "A 2026 study of funding rates on 26 crypto exchanges simulated the 20 largest cross-exchange gaps with costs. 8 made money and 12 lost. What that means for traders.", "Same coin, different funding on each exchange. Why most of that gap is not profit.", "2026-12-24"),
     ("crypto-trend-factor-re-audit", "A published crypto trend factor was re-checked. 4.07% a week became 0.05%.", "A published crypto trend factor, re-audited: 4.07% a week became 0.05%", "A 2026 re-audit rebuilt a well-known crypto trend factor from its own code. What changed, why one coin decides the result, and what traders should check in their own backtests.", "What a 2026 re-audit of a famous crypto factor found, and what it means for your backtest.", "2026-12-24"),
     ("one-strategy-500-ways",
      "We tested one strategy 500 ways. Here is what survived.",
